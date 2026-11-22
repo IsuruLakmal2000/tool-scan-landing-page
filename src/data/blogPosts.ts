@@ -679,7 +679,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 06, 2026',
         author: 'Isuru',
         keywords: ['types of pliers', 'plier identification guide', 'pliers guide', 'hand tool identification', 'ToolScan app'],
-        relatedPostIds: ['3', '6', '11', '21'],
+        relatedPostIds: ['3', '6', '11', '21', '23'],
         content: `
       <p>Open almost any toolbox in the world, and you will find at least one pair of pliers. But take a closer look at a professional mechanic's rolling cart, an electrician's pouch, or a jeweler's bench, and you will realize that "pliers" is not just one tool—it is an entire family of specialized hand tools, each meticulously engineered to grip, cut, twist, bend, or crimp materials under precise mechanical leverage.</p>
 
@@ -1519,7 +1519,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 15, 2026',
         author: 'Isuru',
         keywords: ['precision measuring tools', 'caliper vs micrometer', 'machinist tools guide', 'dial indicator', 'ToolScan app'],
-        relatedPostIds: ['5', '1', '11', '21', '22'],
+        relatedPostIds: ['5', '1', '11', '21', '22', '23'],
         content: `
       <p>In general carpentry and home repair, a 1/16-inch (1.5mm) discrepancy can often be hidden with wood putty or a gentle tap of a mallet. But in precision machining, engine rebuilding, gunsmithing, and aerospace manufacturing, a discrepancy of 0.001 inches (one-thousandth of an inch, or 25 microns)—less than half the thickness of a human hair—is the difference between an engine running smoothly for 200,000 miles or seizing completely on the test stand.</p>
 
@@ -1780,7 +1780,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 19, 2026',
         author: 'Isuru',
         keywords: ['torque wrench types','click vs digital torque wrench','torque wrench calibration','ISO 6789','how to use a torque wrench','ToolScan app'],
-        relatedPostIds: ['11', '20', '21'],
+        relatedPostIds: ['11', '20', '21', '23'],
         content: `
 <p>A <strong>torque wrench</strong> is a calibrated hand tool that tightens a nut or bolt to a specific, measurable torque, usually expressed in newton-metres (N·m) or foot-pounds (ft·lb). The four main types are click (micrometer), digital (electronic), split-beam, and dial. Each one tells you when the target torque is reached in a different way: an audible click, a beep, a flexing pointer, or a needle on a gauge. Accuracy is typically ±4% for click wrenches and ±1% to ±2% for digital models, as defined by ISO 6789.</p>
 
@@ -1933,6 +1933,198 @@ export const blogPosts: BlogPost[] = [
 <p>No. Store click wrenches at their lowest marked value so the spring is relaxed but the mechanism stays in tension.</p>
 
 <p>Knowing which torque wrench you have, and how to read and care for it, is the difference between a joint that holds for decades and one that fails in a season.</p>
+    `
+    },
+    {
+        id: '23',
+        slug: 'sheet-metal-aviation-hand-tools-guide',
+        title: 'Sheet Metal & Aviation Hand Tools: Cleco Pliers, Hand Seamers, and Aviation Snips Explained',
+        excerpt: 'Identify Cleco pliers, hand seamers and aviation snips. Compare snip color codes, Cr-Mo-V blade hardness (HRC 58-62), gauge capacity and Cleco sizes for clean sheet metal and aircraft work.',
+        date: 'November 22, 2026',
+        author: 'Isuru',
+        keywords: ['sheet metal hand tools','aviation snips color code','cleco pliers','hand seamer uses','aviation snips vs tin snips','ToolScan app'],
+        relatedPostIds: ['10', '20', '22'],
+        content: `
+<p><strong>Sheet metal and aviation hand tools</strong> are specialized cutting, bending, and fastening tools designed for thin metal, typically 0.5 mm to 2 mm thick. The three most commonly confused are Cleco pliers (which temporarily clamp sheet metal for riveting), hand seamers (wide-jaw pliers that bend and flatten sheet edges), and aviation snips (compound-leverage shears color-coded for left, right, or straight cuts). Identifying them correctly prevents ruined panels, crushed fingers, and damaged blades.</p>
+
+<figure>
+
+<img src="/assets/blog/pliers-types-illustration.jpg" alt="Hand-drawn technical illustration of pliers types including specialty pliers used for sheet metal work" />
+
+<figcaption>Figure 1: Sheet metal tools are specialty relatives of common pliers. Jaw shape and handle color are the fastest identifiers.</figcaption>
+
+</figure>
+
+<h2>Why These Tools Look Strange</h2>
+
+<p>Thin metal behaves differently from wood or thick steel. It tears, work-hardens, and leaves razor edges. A general-purpose plier or tin snip often distorts the part or leaves a ragged cut. Aircraft skins, HVAC ducting, and automotive body panels all use dedicated tools that grip over a wide area, cut with high leverage, and bend along a clean line.</p>
+
+<p>If you found an odd pair of wide, flat-jawed pliers or a pair of color-handled shears in a toolbox, it almost certainly belongs to this family.</p>
+
+<h2>Cleco Pliers and Cleco Fasteners</h2>
+
+<p><strong>Cleco pliers</strong> are spring-loaded pliers used to install and remove Cleco fasteners, which are temporary spring-loaded clamps that hold sheet metal layers together through a pre-drilled rivet hole. The name comes from the original maker, Cleveland Pneumatic Tool Company.</p>
+
+<h3>How a Cleco Works</h3>
+
+<p>A Cleco fastener has a two-piece plunger with a spring-loaded body. Squeezing the pliers compresses the spring and retracts the two-prong tip so it can slide into a hole. Releasing the pliers expands the prongs behind the sheet, clamping the layers tight.</p>
+
+<ul>
+<li><strong>Standard sizes (color-coded by hole diameter):</strong> 3/32" (silver), 1/8" (copper), 5/32" (black), 3/16" (brass), 1/4" (gold)</li>
+<li><strong>Clamping grip range:</strong> from 0.020" up to about 1" of stacked material depending on the body length</li>
+<li><strong>Material:</strong> Cleco bodies are usually zinc or nickel-plated steel. Prongs are hardened steel, around HRC 50 to 55.</li>
+<li><strong>Standard:</strong> Aircraft assembly typically references NAS (National Aerospace Standard) and MIL-specs for temporary fasteners.</li>
+</ul>
+
+<h3>How to Identify Cleco Pliers</h3>
+
+<ol>
+<li><strong>Narrow, flat nose</strong> with a small cavity or notch at the tip that grips the Cleco's collar.</li>
+<li><strong>Spring between the handles</strong> that keeps the jaws open.</li>
+<li><strong>Smooth or slightly knurled grips</strong> because the tool is used in repetitive motion.</li>
+</ol>
+
+<h2>Hand Seamers</h2>
+
+<p>A <strong>hand seamer</strong> is a wide-jaw plier, usually 3 inches (75 mm) across, that bends, flattens, and folds sheet metal edges. The jaws are offset from the handles at a right angle, so you can reach flat along a panel.</p>
+
+<ul>
+<li><strong>Jaw widths:</strong> 2" (50 mm), 3" (75 mm), 6" (150 mm)</li>
+<li><strong>Handle offset:</strong> Most are 90 degrees, a few are straight</li>
+<li><strong>Typical material:</strong> Drop-forged Cr-V steel at HRC 45 to 52, sometimes with plastic-dipped grips</li>
+<li><strong>Capacity:</strong> Up to 22 gauge (0.8 mm) mild steel, 20 gauge for aluminum</li>
+</ul>
+
+<h3>Common Uses</h3>
+
+<ul>
+<li>Folding the edge of an HVAC duct</li>
+<li>Bending flashing around a chimney</li>
+<li>Crimping a seam on a sheet metal box</li>
+<li>Straightening a bent edge on an aircraft panel</li>
+</ul>
+
+<p>The wide jaws spread pressure so the metal bends in a straight line rather than kinking at a single pinch point, which a standard pair of pliers would create.</p>
+
+<h2>Aviation Snips (Compound Snips)</h2>
+
+<p><strong>Aviation snips</strong> are compound-leverage shears that cut sheet metal using a hinge-and-gear mechanism, multiplying hand force by roughly 3 to 4 times. They are called aviation snips because they were popularized for cutting aluminum aircraft skins during World War II. Their colored handles tell you which way they cut.</p>
+
+<h3>The Color Code</h3>
+
+<table>
+<thead><tr><th>Handle Color</th><th>Cut Direction</th><th>Typical Use</th></tr></thead>
+<tbody>
+<tr><td>Red</td><td>Left curve</td><td>Cutting counterclockwise curves, left side straight cuts</td></tr>
+<tr><td>Green</td><td>Right curve</td><td>Cutting clockwise curves, right side straight cuts</td></tr>
+<tr><td>Yellow</td><td>Straight</td><td>Straight cuts, gentle curves in either direction</td></tr>
+</tbody>
+</table>
+
+<p>This color code is standard across brands such as Wiss, Malco, Midwest, and Crescent. Always verify before cutting. Red means the waste goes to the right, so the cut curves left.</p>
+
+<h3>Blade and Steel Specifications</h3>
+
+<ul>
+<li><strong>Blade steel:</strong> Forged molybdenum or Cr-Mo-V steel, heat treated to about HRC 58 to 62 on the cutting edge</li>
+<li><strong>Blade length:</strong> 1-1/4" to 1-3/4" cutting length</li>
+<li><strong>Overall length:</strong> 10" (250 mm) is the most common</li>
+<li><strong>Capacity:</strong> 18 gauge (1.2 mm) cold-rolled steel, 16 gauge (1.5 mm) aluminum, 24 gauge (0.6 mm) stainless steel</li>
+<li><strong>Serrated blades:</strong> The serrations grip the metal and stop it from slipping out of the jaws as you cut</li>
+</ul>
+
+<blockquote><p><strong>Safety note:</strong> Aviation snips are for sheet metal only. Do not cut wire, nails, or hardened steel. Chipped edges are almost always caused by cutting a material harder than the blade.</p></blockquote>
+
+<h2>Specification Comparison</h2>
+
+<table>
+<thead><tr><th>Tool</th><th>Primary Function</th><th>Typical Capacity</th><th>Typical Steel</th><th>Identification Cue</th></tr></thead>
+<tbody>
+<tr><td>Cleco pliers</td><td>Install and remove Cleco clamps</td><td>Holes 3/32" to 1/4"</td><td>Cr-V, HRC 45-52</td><td>Narrow nose with small notch</td></tr>
+<tr><td>Hand seamer (3")</td><td>Bend and flatten sheet edges</td><td>22 gauge steel</td><td>Forged Cr-V, HRC 45-52</td><td>Wide, offset flat jaws</td></tr>
+<tr><td>Aviation snips (left, red)</td><td>Cut left curves</td><td>18 gauge steel</td><td>Cr-Mo-V, HRC 58-62</td><td>Red handles, compound pivot</td></tr>
+<tr><td>Aviation snips (right, green)</td><td>Cut right curves</td><td>18 gauge steel</td><td>Cr-Mo-V, HRC 58-62</td><td>Green handles, compound pivot</td></tr>
+<tr><td>Aviation snips (straight, yellow)</td><td>Straight cuts</td><td>18 gauge steel</td><td>Cr-Mo-V, HRC 58-62</td><td>Yellow handles, compound pivot</td></tr>
+<tr><td>Tin snips (straight)</td><td>Light straight cuts</td><td>24 gauge steel</td><td>Carbon steel</td><td>Simple pivot, no compound gears</td></tr>
+</tbody>
+</table>
+
+<h2>Related Sheet Metal Tools You Might Find</h2>
+
+<ul>
+<li><strong>Duckbill (pelican) pliers:</strong> Flat, wide jaws for forming and holding thin stock.</li>
+<li><strong>Rivet squeezers and pop riveters:</strong> Set aircraft and general-purpose rivets after clamping with Clecos.</li>
+<li><strong>Hole punches and step drills:</strong> Make clean holes without tearing thin metal.</li>
+<li><strong>Bench-top brake and slip roll:</strong> Form longer bends and curves than a seamer can.</li>
+<li><strong>Deburring tool:</strong> Removes the sharp edge left after cutting or drilling.</li>
+</ul>
+
+<blockquote><p><strong>Identify any tool with ToolScan.</strong> Found a pair of wide-jawed pliers or color-handled snips and not sure what they do? Point your phone camera at it and ToolScan identifies it in seconds.</p><p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p></blockquote>
+
+<h2>How to Cut Sheet Metal Cleanly</h2>
+
+<ol>
+<li><strong>Mark the line</strong> with a scribe or fine marker, not a pencil, which is hard to see on bare aluminum.</li>
+<li><strong>Support the sheet</strong> on a flat surface and clamp it if needed. A flapping sheet bends along the cut and leaves a wavy edge.</li>
+<li><strong>Use the correct snip.</strong> Match the handle color to the curve direction.</li>
+<li><strong>Cut with the middle of the blades</strong>, not the tips. Take long, smooth strokes and stop before the blade tips close, so you do not leave a nick.</li>
+<li><strong>Keep the waste curling away</strong> from the blade. Aviation snips curl the waste to one side, and that side differs for each color.</li>
+<li><strong>Deburr the edge</strong> with a file or deburring tool before handling the part.</li>
+<li><strong>Wear cut-resistant gloves and eye protection.</strong> Fresh sheet metal edges slice skin easily, and tiny shards can fly during cutting.</li>
+</ol>
+
+<h2>Installing Clecos Correctly</h2>
+
+<ol>
+<li>Drill matching pilot holes through both layers, using a drill bit slightly smaller than the final hole, for example a #40 bit (0.098") for 3/32" rivets.</li>
+<li>Squeeze the Cleco pliers to compress the fastener and insert it into the hole.</li>
+<li>Release the pliers so the fastener clamps the sheets.</li>
+<li>Place one Cleco every 6 to 8 inches along a seam, and one in every second or third hole around corners.</li>
+<li>Replace each Cleco with a rivet in sequence, removing the clamp only after the rivet is set.</li>
+</ol>
+
+<h2>Care and Maintenance</h2>
+
+<ul>
+<li><strong>Oil the pivot</strong> of snips and seamers with a drop of light machine oil every few uses.</li>
+<li><strong>Wipe off residue.</strong> Aluminum dust and cutting fluid cause stiff action and corrosion.</li>
+<li><strong>Store snips closed</strong> with the lock latch engaged, so the blades do not nick each other.</li>
+<li><strong>Sharpen only the beveled edge</strong> of the blade with a fine stone. Never sharpen the flat face.</li>
+<li><strong>Check Cleco springs</strong> for stretch and the prongs for burrs. Replace worn Clecos, because a weak clamp lets sheets shift during riveting.</li>
+</ul>
+
+<h2>Which Tools Do You Actually Need?</h2>
+
+<ul>
+<li><strong>Home HVAC or gutter work:</strong> One set of red, green, and yellow aviation snips plus one 3" hand seamer.</li>
+<li><strong>Hobby aircraft builder:</strong> A box of 3/32" and 1/8" Clecos, Cleco pliers, a pneumatic or hand rivet squeezer, and deburring tools.</li>
+<li><strong>Car body repair:</strong> Straight and left snips, a 3" seamer, and a set of locking sheet metal clamps.</li>
+<li><strong>Metal craft or model maker:</strong> Light-duty aviation snips and a pair of duckbill pliers.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What are aviation snips used for?</h3>
+
+<p>Aviation snips cut sheet metal such as aluminum, mild steel, and stainless steel up to about 18 gauge. They use compound leverage so you can cut with less force than ordinary tin snips.</p>
+
+<h3>What do the red, green, and yellow handles on snips mean?</h3>
+
+<p>Red cuts to the left, green cuts to the right, and yellow cuts straight. The color tells you the direction the blade steers the waste.</p>
+
+<h3>What is a Cleco?</h3>
+
+<p>A Cleco is a temporary, spring-loaded fastener that holds sheet metal layers together before permanent rivets are installed. Cleco pliers are the tool used to insert and remove them.</p>
+
+<h3>What is a hand seamer used for?</h3>
+
+<p>A hand seamer has wide, flat jaws for bending and flattening sheet metal edges evenly, such as duct seams, flashing folds, and panel hems.</p>
+
+<h3>Can I use tin snips instead of aviation snips?</h3>
+
+<p>For thin, straight cuts, yes. But tin snips have no compound gear action, so they struggle on thicker metal and tight curves, and they tend to distort the cut edge.</p>
+
+<p>Once you know the handle color, jaw shape, and pivot style, any sheet metal tool in your workshop becomes easy to identify and use with confidence.</p>
     `
     }
 ];

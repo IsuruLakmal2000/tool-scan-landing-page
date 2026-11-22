@@ -316,7 +316,15 @@ async function run() {
       date: '2026-11-19',
       author: 'Isuru',
       keywords: ['torque wrench types','click vs digital torque wrench','torque wrench calibration','ISO 6789','how to use a torque wrench','ToolScan app'],
-      relatedPostIds: ['11', '20', '21']
+      relatedPostIds: ['11', '20', '21', '23']
+    },
+    'sheet-metal-aviation-hand-tools-guide': {
+      slug: 'sheet-metal-aviation-hand-tools-guide',
+      excerpt: 'Identify Cleco pliers, hand seamers and aviation snips. Compare snip color codes, Cr-Mo-V blade hardness (HRC 58-62), gauge capacity and Cleco sizes for clean sheet metal and aircraft work.',
+      date: '2026-11-22',
+      author: 'Isuru',
+      keywords: ['sheet metal hand tools','aviation snips color code','cleco pliers','hand seamer uses','aviation snips vs tin snips','ToolScan app'],
+      relatedPostIds: ['10', '20', '22']
     }
   };
 
