@@ -90,7 +90,7 @@ If you are standing in a crowded garage sale with other pickers circling the tab
 > **Snap a photo on ToolScan for immediate identification without searching forums.**
 > 
 > *Available now on iOS and Android:*
-> [Download on the Apple App Store](https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282) · [Get it on Google Play](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)
+> [Download on the Apple App Store](https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&ct=toolid-landing&mt=8) · [Get it on Google Play](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)
 
 ---
 

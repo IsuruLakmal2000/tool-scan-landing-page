@@ -174,7 +174,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                 <div style={{ marginTop: '60px', paddingTop: '40px', borderTop: '1px solid #eee' }}>
                     <h3 style={{ fontSize: '24px', fontWeight: '700', marginBottom: '20px' }}>Ready to identify your tools?</h3>
                     <div style={{ display: 'flex', gap: '16px' }}>
-                        <StoreButton store="app-store" href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" />
+                        <StoreButton store="app-store" href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&ct=toolid-landing&mt=8" />
                         <StoreButton store="play-store" variant="light" href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en" />
                     </div>
                 </div>

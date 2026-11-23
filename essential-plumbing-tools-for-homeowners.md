@@ -100,7 +100,7 @@ With **ToolScan**, simply snap a photo on your smartphone. ToolScan's computer v
 > **Identify basin wrenches, pipe cutters, and flaring tools instantly.**
 > 
 > *Download ToolScan today:*
-> [ToolScan on the Apple App Store](https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282) · [ToolScan on Google Play](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)
+> [ToolScan on the Apple App Store](https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&ct=toolid-landing&mt=8) · [ToolScan on Google Play](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)
 
 ---
 

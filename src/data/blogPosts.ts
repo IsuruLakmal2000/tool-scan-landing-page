@@ -355,7 +355,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>And when you need an answer in seconds rather than hours, ToolScan has you covered. Download the app, point your camera, and go from mystery to mastery in one tap.</p>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
 
       <p><em>Looking for more? Check out our guides on <a href="/blog/identifying-antique-hand-tools">The Ultimate Guide to Identifying Antique Hand Tools</a> and <a href="/blog/10-essential-tools-homeowner">10 Essential Tools Every Homeowner Should Own</a>.</em></p>
     `
@@ -428,7 +428,7 @@ export const blogPosts: BlogPost[] = [
       <p>Cars break down. Tires go flat. Batteries die at the worst possible moments. None of that is avoidable, but being stuck without the right tools is. A car toolkit doesn't need to be expensive or complicated. It needs to cover the basics: fix a flat, jump a battery, stay visible, stay safe, and handle the small stuff before it becomes a big problem.</p>
       <p>Start with the essentials, build up from there, and check your kit twice a year. The next time something goes wrong on the road, you'll be glad it's already in the trunk.</p>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -568,7 +568,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>With a methodical eye, an understanding of historic trades, and <strong>ToolScan</strong> in your pocket, you can uncover the story behind every mystery tool within seconds.</p>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -668,7 +668,7 @@ export const blogPosts: BlogPost[] = [
         <li>Safety considerations and collectible value</li>
       </ul>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -788,7 +788,7 @@ export const blogPosts: BlogPost[] = [
         <li>ToolScan’s neural computer vision engine analyzes the jaw profile, pivot joint geometry, and handle configuration to identify the tool, explain its original trade purpose, and suggest best practices for safe use.</li>
       </ul>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -912,7 +912,7 @@ export const blogPosts: BlogPost[] = [
         <li>The app determines the exact matching socket or wrench size (Metric or SAE) and warns you about potential cross-fit traps (such as mistakenly using a 1/2-inch wrench on a 13mm bolt).</li>
       </ul>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -998,7 +998,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>With <strong>ToolScan</strong>, simply snap a photo on your smartphone. ToolScan's computer vision identifies the exact plumbing tool or fitting, provides specifications, and explains proper operating steps so you can tackle sink repairs with confidence.</p>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -1079,7 +1079,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>With <strong>ToolScan</strong>, simply scan the tool with your phone camera. ToolScan’s machine-learning model instantly identifies the tool, displays its safety ratings and dielectric classification, and provides clear step-by-step instructions so you never take chances around electrical circuits.</p>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -1148,7 +1148,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>With <strong>ToolScan</strong>, simply scan your woodworking hand tools with your smartphone. ToolScan instantly identifies vintage and modern carpentry tools, breaks down iron sharpening angles, and delivers step-by-step setup guides directly to your bench.</p>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -1219,7 +1219,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>With <strong>ToolScan</strong>, simply point your camera at any automotive specialty tool. ToolScan instantly recognizes the tool, details its vehicle make/model compatibility, and provides practical torque specs and operating guidelines.</p>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -1315,7 +1315,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>With <strong>ToolScan</strong>, simply snap a photo. ToolScan identifies your tool type, explains which drill bits and driver accessories it accepts, and recommends optimal speed and clutch settings for your specific project.</p>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -1375,7 +1375,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>With <strong>ToolScan</strong>, simply snap a close-up photo of your saw blade. ToolScan’s machine-learning vision system calculates teeth-per-inch (TPI), identifies the exact tooth geometry (crosscut vs. rip), and explains proper cutting angles and techniques.</p>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -1438,7 +1438,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>With <strong>ToolScan</strong>, simply point your camera at the pipe joint. ToolScan instantly recognizes the pipe material, identifies the correct wrench type and sizing, and warns you about cross-threading and surface-damage risks before you apply torque.</p>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -1508,7 +1508,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>With <strong>ToolScan</strong>, simply snap a picture of the blade and striking end. ToolScan instantly recognizes the chisel type, confirms whether it is tempered for metal or wood, displays its bevel angle recommendations, and delivers crucial safety warnings before you strike it with a hammer.</p>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -1605,7 +1605,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>With <strong>ToolScan</strong>, simply snap a photo of any measuring instrument. ToolScan’s computer vision engine instantly recognizes the tool, classifies its graduation standard (Imperial vs. Metric, 0.001" vs. 0.0001"), explains proper zero-calibration procedures, and guides you on how to read its scales accurately.</p>
 
-      <p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
+      <p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p>
     `
     },
     {
@@ -1744,7 +1744,7 @@ export const blogPosts: BlogPost[] = [
 
 <blockquote>
 <p><strong>Scan it with ToolScan.</strong> Snap a photo of any screwdriver, bit, or fastener head and ToolScan's computer vision identifies the drive type, size, and correct matching tool in seconds.</p>
-<p><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></p>
+<p><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></p>
 </blockquote>
 
 <h2>Frequently Asked Questions</h2>
@@ -1872,7 +1872,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>If you inherited a tool with no clear markings, a quick scan in ToolScan can identify the type and typical use.</p>
 
-<blockquote><p><strong>Identify any tool with ToolScan.</strong> Found an unmarked wrench, a mystery gauge or a tool you cannot name? Point your phone camera at it and ToolScan identifies it in seconds.</p><p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p></blockquote>
+<blockquote><p><strong>Identify any tool with ToolScan.</strong> Found an unmarked wrench, a mystery gauge or a tool you cannot name? Point your phone camera at it and ToolScan identifies it in seconds.</p><p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p></blockquote>
 
 <h2>How to Use a Torque Wrench Correctly</h2>
 
@@ -2059,7 +2059,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Deburring tool:</strong> Removes the sharp edge left after cutting or drilling.</li>
 </ul>
 
-<blockquote><p><strong>Identify any tool with ToolScan.</strong> Found a pair of wide-jawed pliers or color-handled snips and not sure what they do? Point your phone camera at it and ToolScan identifies it in seconds.</p><p><strong><a href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p></blockquote>
+<blockquote><p><strong>Identify any tool with ToolScan.</strong> Found a pair of wide-jawed pliers or color-handled snips and not sure what they do? Point your phone camera at it and ToolScan identifies it in seconds.</p><p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8" target="_blank" rel="noopener noreferrer">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></strong></p></blockquote>
 
 <h2>How to Cut Sheet Metal Cleanly</h2>
 

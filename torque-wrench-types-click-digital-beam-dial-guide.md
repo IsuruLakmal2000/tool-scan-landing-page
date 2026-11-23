@@ -74,7 +74,7 @@ If you inherited a tool with no clear markings, a quick scan in ToolScan can ide
 
 > **Identify any tool with ToolScan.** Found an unmarked wrench, a mystery gauge or a tool you cannot name? Point your phone camera at it and ToolScan identifies it in seconds.
 >
-> **[Download ToolScan on the App Store](https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282)** | **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)**
+> **[Download ToolScan on the App Store](https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&ct=toolid-landing&mt=8)** | **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)**
 
 ## How to Use a Torque Wrench Correctly
 

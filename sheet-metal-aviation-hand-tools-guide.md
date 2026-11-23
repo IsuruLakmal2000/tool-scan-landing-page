@@ -102,7 +102,7 @@ This color code is standard across brands such as Wiss, Malco, Midwest, and Cres
 
 > **Identify any tool with ToolScan.** Found a pair of wide-jawed pliers or color-handled snips and not sure what they do? Point your phone camera at it and ToolScan identifies it in seconds.
 >
-> **[Download ToolScan on the App Store](https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282)** | **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)**
+> **[Download ToolScan on the App Store](https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&ct=toolid-landing&mt=8)** | **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)**
 
 ## How to Cut Sheet Metal Cleanly
 

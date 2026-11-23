@@ -83,7 +83,7 @@ export default function Home() {
           </div>
 
           <div className="animate-fade-in-up delay-200" style={{ display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <StoreButton store="app-store" href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" />
+            <StoreButton store="app-store" href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&ct=toolid-landing&mt=8" />
             <StoreButton store="play-store" variant="light" href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en" />
           </div>
 
@@ -235,7 +235,7 @@ export default function Home() {
             Download ToolScan today and take the guesswork out of tool recognition!
           </p>
           <div style={{ display: 'flex', gap: '16px', justifyContent: 'center' }}>
-            <StoreButton store="app-store" variant="light" href="https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282" />
+            <StoreButton store="app-store" variant="light" href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&ct=toolid-landing&mt=8" />
             <StoreButton store="play-store" variant="dark" href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en" />
           </div>
         </div>

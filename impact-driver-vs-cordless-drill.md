@@ -101,7 +101,7 @@ With **ToolScan**, simply snap a photo. ToolScan identifies your tool type, expl
 > **Identify which chuck mechanism your power tool has with ToolScan.**
 > 
 > *Get ToolScan on your device:*
-> [Download ToolScan on the App Store](https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282) · [Get ToolScan on Google Play](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)
+> [Download ToolScan on the App Store](https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&ct=toolid-landing&mt=8) · [Get ToolScan on Google Play](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)
 
 ---
 

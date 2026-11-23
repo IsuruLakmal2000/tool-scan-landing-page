@@ -142,7 +142,7 @@ With **ToolScan**, identifying any pair of pliers takes seconds:
 > **Not sure if you’re holding linesman, slip-joint, or tongue-and-groove pliers? Scan to verify.**
 > 
 > *Download ToolScan today:*
-> [Get ToolScan on iOS](https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282) · [Get ToolScan on Android](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)
+> [Get ToolScan on iOS](https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&ct=toolid-landing&mt=8) · [Get ToolScan on Android](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)
 
 ---
 

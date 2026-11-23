@@ -110,7 +110,7 @@ Point your camera at the tool, take a snapshot, and ToolScan instantly identifie
 > **Ran into a tool that doesn’t look like anything in your toolbox? Let ToolScan scan it.**
 > 
 > *Get instant expert answers on your phone:*
-> [Download ToolScan on the App Store](https://apps.apple.com/lk/app/toolscan-tool-identifier/id6751974282) · [Get ToolScan on Google Play](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)
+> [Download ToolScan on the App Store](https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&ct=toolid-landing&mt=8) · [Get ToolScan on Google Play](https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&hl=en)
 
 ---
 
