@@ -325,6 +325,14 @@ async function run() {
       author: 'Isuru',
       keywords: ['sheet metal hand tools','aviation snips color code','cleco pliers','hand seamer uses','aviation snips vs tin snips','ToolScan app'],
       relatedPostIds: ['10', '20', '22']
+    },
+    'masonry-tiling-hand-tools-trowels-floats-guide': {
+      slug: 'masonry-tiling-hand-tools-trowels-floats-guide',
+      excerpt: 'Identify brick, pointing, margin and notched trowels and grout floats. Compare notch sizes by tile size, spring-steel blade hardness (HRC 45-52), ANSI A108/A118 standards and ASTM C270 mortar types.',
+      date: '2026-11-25',
+      author: 'Isuru',
+      keywords: ['masonry hand tools','notched trowel size guide','margin trowel vs pointing trowel','grout float types','tiling tools identification','ToolScan app'],
+      relatedPostIds: ['10', '20', '23']
     }
   };
 

@@ -679,7 +679,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 06, 2026',
         author: 'Isuru',
         keywords: ['types of pliers', 'plier identification guide', 'pliers guide', 'hand tool identification', 'ToolScan app'],
-        relatedPostIds: ['3', '6', '11', '21', '23'],
+        relatedPostIds: ['3', '6', '11', '21', '23', '24'],
         content: `
       <p>Open almost any toolbox in the world, and you will find at least one pair of pliers. But take a closer look at a professional mechanic's rolling cart, an electrician's pouch, or a jeweler's bench, and you will realize that "pliers" is not just one tool—it is an entire family of specialized hand tools, each meticulously engineered to grip, cut, twist, bend, or crimp materials under precise mechanical leverage.</p>
 
@@ -1519,7 +1519,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 15, 2026',
         author: 'Isuru',
         keywords: ['precision measuring tools', 'caliper vs micrometer', 'machinist tools guide', 'dial indicator', 'ToolScan app'],
-        relatedPostIds: ['5', '1', '11', '21', '22', '23'],
+        relatedPostIds: ['5', '1', '11', '21', '22', '23', '24'],
         content: `
       <p>In general carpentry and home repair, a 1/16-inch (1.5mm) discrepancy can often be hidden with wood putty or a gentle tap of a mallet. But in precision machining, engine rebuilding, gunsmithing, and aerospace manufacturing, a discrepancy of 0.001 inches (one-thousandth of an inch, or 25 microns)—less than half the thickness of a human hair—is the difference between an engine running smoothly for 200,000 miles or seizing completely on the test stand.</p>
 
@@ -1943,7 +1943,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 22, 2026',
         author: 'Isuru',
         keywords: ['sheet metal hand tools','aviation snips color code','cleco pliers','hand seamer uses','aviation snips vs tin snips','ToolScan app'],
-        relatedPostIds: ['10', '20', '22'],
+        relatedPostIds: ['10', '20', '22', '24'],
         content: `
 <p><strong>Sheet metal and aviation hand tools</strong> are specialized cutting, bending, and fastening tools designed for thin metal, typically 0.5 mm to 2 mm thick. The three most commonly confused are Cleco pliers (which temporarily clamp sheet metal for riveting), hand seamers (wide-jaw pliers that bend and flatten sheet edges), and aviation snips (compound-leverage shears color-coded for left, right, or straight cuts). Identifying them correctly prevents ruined panels, crushed fingers, and damaged blades.</p>
 
@@ -2125,6 +2125,190 @@ export const blogPosts: BlogPost[] = [
 <p>For thin, straight cuts, yes. But tin snips have no compound gear action, so they struggle on thicker metal and tight curves, and they tend to distort the cut edge.</p>
 
 <p>Once you know the handle color, jaw shape, and pivot style, any sheet metal tool in your workshop becomes easy to identify and use with confidence.</p>
+    `
+    },
+    {
+        id: '24',
+        slug: 'masonry-tiling-hand-tools-trowels-floats-guide',
+        title: 'Masonry \u0026 Tiling Hand Tools: Notched Trowels, Margin Trowels, and Grout Floats Explained',
+        excerpt: 'Identify brick, pointing, margin and notched trowels and grout floats. Compare notch sizes by tile size, spring-steel blade hardness (HRC 45-52), ANSI A108/A118 standards and ASTM C270 mortar types.',
+        date: 'November 25, 2026',
+        author: 'Isuru',
+        keywords: ['masonry hand tools','notched trowel size guide','margin trowel vs pointing trowel','grout float types','tiling tools identification','ToolScan app'],
+        relatedPostIds: ['10', '20', '23'],
+        content: `
+<p><strong>Masonry and tiling hand tools</strong> are flat-bladed and rubber-faced tools used to spread, shape, and finish mortar, thinset adhesive, and grout. The most commonly confused are notched trowels (which comb thinset into uniform ridges), margin trowels (small rectangular blades for mixing and tight spaces), and grout floats (rubber-faced pads that press grout into tile joints). Choosing the correct size and notch profile decides whether tile bonds fully or sounds hollow within a year.</p>
+
+<figure>
+
+<img src="/assets/blog/mystery-tools-illustration.jpg" alt="Hand-drawn technical illustration of mystery hand tools, including trowel-style masonry tools" />
+
+<figcaption>Figure 1: Trowels look alike at a glance. Blade shape, edge profile, and notch pattern are the fastest identifiers.</figcaption>
+
+</figure>
+
+<h2>Why Masonry and Tiling Tools Are Hard to Identify</h2>
+
+<p>A trowel is a trowel until you need to buy or use one. A brick trowel, a pointing trowel, a margin trowel, a gauging trowel, and a flooring trowel all share a flat steel blade and a handle, yet each solves a different problem. Brick work moves heavy mortar by the pound. Tiling controls adhesive thickness measured in fractions of an inch. Finishing grout requires a soft face that will not scratch glazed tile.</p>
+
+<p>If you inherited an odd flat blade, a toothed steel plate, or a rubber-faced block, it almost certainly belongs to this family. The features below separate them quickly.</p>
+
+<h2>Brick Trowels</h2>
+
+<p>A <strong>brick trowel</strong> is a large, diamond- or teardrop-shaped trowel used to pick up, throw, and spread mortar when laying brick and block.</p>
+
+<ul>
+<li><strong>Blade length:</strong> 10 to 13 inches (254 to 330 mm), tapering to a point</li>
+<li><strong>Shape:</strong> Symmetrical "London" pattern or the offset "Philadelphia" pattern, which is wider at the heel</li>
+<li><strong>Steel:</strong> Forged high-carbon steel, spring-tempered to roughly HRC 45 to 52 so the blade flexes without taking a set</li>
+<li><strong>Handle:</strong> Wood, or shock-absorbing rubber and polymer, set on a offset shank so your knuckles clear the mortar bed</li>
+</ul>
+
+<p>Left- and right-handed versions exist because the blade edge that cuts and "buttering" brick ends is the working side.</p>
+
+<h2>Pointing, Gauging, and Margin Trowels</h2>
+
+<ul>
+<li><strong>Pointing trowel:</strong> A small 4 to 6 inch (100 to 150 mm) pointed blade for repointing joints and patching.</li>
+<li><strong>Gauging trowel:</strong> A rounded-tip trowel, usually 6 to 8 inches, for mixing and measuring small batches of plaster or mortar.</li>
+<li><strong>Margin trowel:</strong> A rectangular blade about 5 by 2 inches (127 by 51 mm) with a flat handle. It mixes thinset in a bucket, scrapes buckets clean, and reaches tight spots next to walls and fixtures.</li>
+</ul>
+
+<p>A quick tell: pointed means mortar, rounded means plaster, rectangular means mixing and tight tile work.</p>
+
+<h2>Notched Trowels: The Tile Setter's Key Tool</h2>
+
+<p>A <strong>notched trowel</strong> has a flat steel blade with teeth cut into one or more edges. Dragged at a consistent angle, it combs thinset into parallel ridges of controlled height. When tile is pressed down, the ridges collapse and fill the gap, creating full contact.</p>
+
+<h3>Notch Profiles</h3>
+
+<ul>
+<li><strong>Square-notch:</strong> Straight-sided teeth. The most common and the most predictable ridge height.</li>
+<li><strong>U-notch:</strong> Rounded teeth that leave rounder ridges. Common for vinyl and resilient flooring adhesives.</li>
+<li><strong>V-notch:</strong> Triangular teeth for thin-bed mastics and small mosaics.</li>
+</ul>
+
+<h3>Size Guide</h3>
+
+<p>Notch size is stated as width by depth, such as 1/4 by 3/8 inch. Match it to tile size and flatness.</p>
+
+<table>
+<thead><tr><th>Tile Size</th><th>Typical Notch (Square)</th><th>Approx. Ridge Depth</th><th>Use Case</th></tr></thead>
+<tbody>
+<tr><td>Mosaic up to 4"</td><td>3/16" V-notch or 1/4" x 1/4"</td><td>3/16"</td><td>Wall mosaics, backsplashes</td></tr>
+<tr><td>4" to 8"</td><td>1/4" x 1/4"</td><td>1/4"</td><td>Standard wall tile</td></tr>
+<tr><td>8" to 12"</td><td>1/4" x 3/8"</td><td>3/8"</td><td>Floor tile</td></tr>
+<tr><td>12" to 15"</td><td>1/2" x 1/2"</td><td>1/2"</td><td>Large floor tile</td></tr>
+<tr><td>Over 15" (large format)</td><td>3/4" x 3/4" or 1/2" x 3/4"</td><td>5/8" or more</td><td>Large-format porcelain, with back-buttering</td></tr>
+</tbody>
+</table>
+
+<p>Large-format tiles, where any side exceeds 15 inches (380 mm), normally also require back-buttering a thin coat on the tile. ANSI A108.5 sets installation requirements for ceramic tile with thinset mortar, and the TCNA Handbook recommends at least 80 percent mortar coverage in dry areas and 95 percent in wet areas and exteriors. To check, lift a freshly set tile and inspect the back for uniform mortar contact.</p>
+
+<h3>Comb Direction</h3>
+
+<p>Pull ridges in a single direction, ideally perpendicular to the tile's shorter edge, so air escapes as you press and slide the tile. Swirling the trowel traps air pockets.</p>
+
+<h2>Grout Floats</h2>
+
+<p>A <strong>grout float</strong> is a rectangular pad with a rubber or foam face and a handle, used to press grout into joints and scrape the surface clean.</p>
+
+<ul>
+<li><strong>Face material:</strong> Rubber, typically Shore A 50 to 60 hardness, firm enough to pack joints but soft enough not to scratch glazed tile</li>
+<li><strong>Dimensions:</strong> Commonly 9 to 10 inches by 4 inches (230 to 255 mm by 100 mm)</li>
+<li><strong>Epoxy float:</strong> A harder, denser rubber made for epoxy grout, which cures hard and resists stains</li>
+<li><strong>Gum rubber vs. foam:</strong> Gum rubber suits cement grout, while a softer foam face is often used for finishing</li>
+</ul>
+
+<p>Hold the float at about a 45 degree angle and sweep diagonally across joints so the edge does not dig grout back out. Use sanded grout for joints wider than 1/8 inch (3 mm) and unsanded grout for narrower joints, per ANSI A118.6 for cementitious grout.</p>
+
+<h2>Other Tools You Will Find in a Tile Box</h2>
+
+<table>
+<thead><tr><th>Tool</th><th>Primary Function</th><th>Identification Cue</th></tr></thead>
+<tbody>
+<tr><td>Brick jointer (striking tool)</td><td>Compresses and shapes mortar joints</td><td>Long steel bar with a curved or V-shaped working edge</td></tr>
+<tr><td>Tile nippers</td><td>Bites small notches and curves out of tile</td><td>Pliers-style with tungsten carbide wheels</td></tr>
+<tr><td>Tile spacers</td><td>Maintain uniform joint width</td><td>Small plastic crosses or T shapes, 1/16" to 1/4"</td></tr>
+<tr><td>Rubber mallet</td><td>Seats tile and levels it</td><td>White or black rubber head</td></tr>
+<tr><td>Tile scraper</td><td>Cleans old thinset or grout</td><td>Short carbide-tipped blade</td></tr>
+<tr><td>Sponge and bucket</td><td>Clears haze and finishes joints</td><td>Dense, fine-pore sponge</td></tr>
+<tr><td>Brick set (bolster)</td><td>Cuts brick and block cleanly</td><td>Wide cold chisel blade, 3 to 4 inches</td></tr>
+</tbody>
+</table>
+
+<h2>Mortar Types and Why They Matter</h2>
+
+<p>The mortar you mix affects which tool and which technique work best. Under ASTM C270, masonry mortar is classified by type and compressive strength:</p>
+
+<ul>
+<li><strong>Type M:</strong> 2,500 psi, used below grade and for heavy loads</li>
+<li><strong>Type S:</strong> 1,800 psi, used for structural walls and exposed work</li>
+<li><strong>Type N:</strong> 750 psi, the general-purpose choice for above-grade exterior walls</li>
+<li><strong>Type O:</strong> 350 psi, for interior non-load-bearing walls</li>
+</ul>
+
+<p>Thinset for tile is a different product from masonry mortar. Thinset is a polymer-modified cement adhesive that meets ANSI A118.4 or A118.11, designed for thin beds rather than thick joints. Using brick mortar under tile gives poor adhesion and cracking.</p>
+
+<blockquote>
+<p><strong>Identify any tool with ToolScan.</strong> Found a toothed trowel, a rubber-faced block, or a flat steel blade at an estate sale and not sure what it does? Point your phone camera at it and ToolScan identifies it in seconds.</p>
+<p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en">Get it on Google Play</a></strong></p>
+</blockquote>
+
+<h2>How to Set a Tile Properly</h2>
+
+<ol>
+<li><strong>Check the substrate.</strong> It should be flat within 1/4 inch over 10 feet for tile under 15 inches, and 1/8 inch over 10 feet for large format.</li>
+<li><strong>Choose the notch</strong> from the size table above.</li>
+<li><strong>Spread a small area</strong> you can tile within 10 to 15 minutes. Thinset skins over and loses bond.</li>
+<li><strong>Comb in one direction</strong> with the trowel held at about 45 degrees.</li>
+<li><strong>Press and slide the tile</strong> perpendicular to the ridges, then lift one occasionally to check coverage.</li>
+<li><strong>Insert spacers</strong> and wait the cure time, usually 24 hours, before grouting.</li>
+<li><strong>Grout and clean</strong> with the float and a damp sponge, wiping diagonally.</li>
+</ol>
+
+<h2>Care and Maintenance</h2>
+
+<ul>
+<li><strong>Wash immediately.</strong> Thinset and grout harden on steel and rubber. Rinse in a bucket, never down a drain, because cement can clog pipes.</li>
+<li><strong>Dry carbon steel blades</strong> and apply a light oil film to prevent rust. Stainless trowels resist rust but cost more.</li>
+<li><strong>Check notch wear.</strong> Teeth wear down with use, leaving thinner ridges and poor coverage. Replace a trowel whose notch has worn visibly or file-check it against a new one.</li>
+<li><strong>Replace cracked float faces.</strong> A nicked rubber edge leaves lines in grout.</li>
+<li><strong>Store trowels hanging or flat</strong> so blades do not bend.</li>
+</ul>
+
+<h2>Which Tools Do You Actually Need?</h2>
+
+<ul>
+<li><strong>Bathroom or backsplash:</strong> A 1/4 by 1/4 inch square-notch trowel, a margin trowel, a grout float, spacers, and a sponge.</li>
+<li><strong>Floor tile:</strong> A 1/2 by 1/2 inch notched trowel, a rubber mallet, a tile cutter, and a large sponge.</li>
+<li><strong>Brick repair:</strong> A pointing trowel, a brick jointer, and a hawk.</li>
+<li><strong>Block wall or patio:</strong> A brick trowel, a level, a line, and a bolster.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is a notched trowel used for?</h3>
+
+<p>A notched trowel spreads tile adhesive into uniform ridges so tile bonds with full contact. The notch size controls how much thinset remains under the tile.</p>
+
+<h3>What size notched trowel should I use for 12x12 tile?</h3>
+
+<p>A 1/4 by 3/8 inch square-notch trowel is typical for 8 to 12 inch tile, though a 1/2 by 1/2 inch notch is common for tiles near 12 inches, especially on uneven floors.</p>
+
+<h3>What is the difference between a margin trowel and a pointing trowel?</h3>
+
+<p>A margin trowel is rectangular and used for mixing and tight spaces. A pointing trowel is pointed and used for packing mortar into brick joints.</p>
+
+<h3>Can I use a grout float on epoxy grout?</h3>
+
+<p>Use a dedicated epoxy float, which is firmer and made for dense, sticky epoxy. A standard rubber float works for cement-based grout.</p>
+
+<h3>Sanded or unsanded grout?</h3>
+
+<p>Use sanded grout for joints wider than 1/8 inch (3 mm) because the sand prevents shrinkage cracks. Use unsanded for narrower joints and for delicate surfaces.</p>
+
+<p>Once you know the blade shape, notch profile, and face material, any trowel or float in your workshop becomes easy to identify and use with confidence.</p>
     `
     }
 ];
