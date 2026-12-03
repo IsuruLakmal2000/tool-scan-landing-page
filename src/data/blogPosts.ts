@@ -679,7 +679,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 06, 2026',
         author: 'Isuru',
         keywords: ['types of pliers', 'plier identification guide', 'pliers guide', 'hand tool identification', 'ToolScan app'],
-        relatedPostIds: ['3', '6', '11', '21', '23', '24'],
+        relatedPostIds: ['3', '6', '11', '21', '23', '24', '25'],
         content: `
       <p>Open almost any toolbox in the world, and you will find at least one pair of pliers. But take a closer look at a professional mechanic's rolling cart, an electrician's pouch, or a jeweler's bench, and you will realize that "pliers" is not just one tool—it is an entire family of specialized hand tools, each meticulously engineered to grip, cut, twist, bend, or crimp materials under precise mechanical leverage.</p>
 
@@ -1519,7 +1519,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 15, 2026',
         author: 'Isuru',
         keywords: ['precision measuring tools', 'caliper vs micrometer', 'machinist tools guide', 'dial indicator', 'ToolScan app'],
-        relatedPostIds: ['5', '1', '11', '21', '22', '23', '24'],
+        relatedPostIds: ['5', '1', '11', '21', '22', '23', '24', '25'],
         content: `
       <p>In general carpentry and home repair, a 1/16-inch (1.5mm) discrepancy can often be hidden with wood putty or a gentle tap of a mallet. But in precision machining, engine rebuilding, gunsmithing, and aerospace manufacturing, a discrepancy of 0.001 inches (one-thousandth of an inch, or 25 microns)—less than half the thickness of a human hair—is the difference between an engine running smoothly for 200,000 miles or seizing completely on the test stand.</p>
 
@@ -1943,7 +1943,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 22, 2026',
         author: 'Isuru',
         keywords: ['sheet metal hand tools','aviation snips color code','cleco pliers','hand seamer uses','aviation snips vs tin snips','ToolScan app'],
-        relatedPostIds: ['10', '20', '22', '24'],
+        relatedPostIds: ['10', '20', '22', '24', '25'],
         content: `
 <p><strong>Sheet metal and aviation hand tools</strong> are specialized cutting, bending, and fastening tools designed for thin metal, typically 0.5 mm to 2 mm thick. The three most commonly confused are Cleco pliers (which temporarily clamp sheet metal for riveting), hand seamers (wide-jaw pliers that bend and flatten sheet edges), and aviation snips (compound-leverage shears color-coded for left, right, or straight cuts). Identifying them correctly prevents ruined panels, crushed fingers, and damaged blades.</p>
 
@@ -2135,7 +2135,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 25, 2026',
         author: 'Isuru',
         keywords: ['masonry hand tools','notched trowel size guide','margin trowel vs pointing trowel','grout float types','tiling tools identification','ToolScan app'],
-        relatedPostIds: ['10', '20', '23'],
+        relatedPostIds: ['10', '20', '23', '25'],
         content: `
 <p><strong>Masonry and tiling hand tools</strong> are flat-bladed and rubber-faced tools used to spread, shape, and finish mortar, thinset adhesive, and grout. The most commonly confused are notched trowels (which comb thinset into uniform ridges), margin trowels (small rectangular blades for mixing and tight spaces), and grout floats (rubber-faced pads that press grout into tile joints). Choosing the correct size and notch profile decides whether tile bonds fully or sounds hollow within a year.</p>
 
@@ -2309,6 +2309,203 @@ export const blogPosts: BlogPost[] = [
 <p>Use sanded grout for joints wider than 1/8 inch (3 mm) because the sand prevents shrinkage cracks. Use unsanded for narrower joints and for delicate surfaces.</p>
 
 <p>Once you know the blade shape, notch profile, and face material, any trowel or float in your workshop becomes easy to identify and use with confidence.</p>
+    `
+    },
+    {
+        id: '25',
+        slug: 'welding-hand-tools-ppe-safety-checklist',
+        title: 'Welding Hand Tools &amp; PPE Safety Checklist: Chipping Hammers, MIG Pliers, Clamps, and Gear Explained',
+        excerpt: 'Identify welding hand tools and PPE: chipping hammers (HRC 50-56), MIG pliers, clamps, magnets and fillet gauges. Includes lens shade charts, ANSI Z87.1, EN 379, EN ISO 11611 standards and an NFPA 51B pre-weld checklist.',
+        date: 'December 3, 2026',
+        author: 'Isuru',
+        keywords: ['welding hand tools','chipping hammer uses','MIG pliers','welding PPE checklist','welding helmet shade guide','welding tools identification','ToolScan app'],
+        relatedPostIds: ['10', '20', '23', '24'],
+        content: `
+<p><strong>Welding hand tools</strong> are the non-powered tools used to prepare, hold, position, and clean up metal before and after an arc is struck: chipping hammers, wire brushes, welding pliers, locking clamps, magnets, and tip cleaners. Paired with correct personal protective equipment (PPE) such as an ANSI Z87.1 / EN 379 auto-darkening helmet, leather gloves, and flame-resistant clothing, they determine weld quality and whether the welder goes home uninjured.</p>
+
+<figure>
+
+<img src="/assets/blog/mystery-tools-illustration.jpg" alt="Hand-drawn technical illustration of mystery hand tools, including a chipping hammer and clamp-style shop tools" />
+
+<figcaption>Figure 1: Welding hand tools often look like ordinary hammers and pliers. Pointed-and-chisel heads, spring-wound shafts, and copper-jawed grips are the giveaways.</figcaption>
+
+</figure>
+
+<h2>Why Welding Tools Are Hard to Identify</h2>
+
+<p>A welding shop drawer looks like a hardware drawer that went through a fire. Many tools are modified versions of common ones. A chipping hammer resembles a small geologist's hammer. Welding pliers resemble standard combination pliers with a notch. Locking C-clamps look identical to those found in a woodshop, except for coatings and swivel pads designed to resist spatter.</p>
+
+<p>If you inherited a spring-handled hammer with a chisel on one end and a point on the other, or a pair of pliers with a hole near the jaws, it almost certainly belongs in this family. The sections below separate each tool by shape, material, and function.</p>
+
+<h2>Chipping Hammers</h2>
+
+<p>A <strong>chipping hammer</strong> removes slag, the glassy flux residue left over a stick (SMAW) or flux-cored (FCAW) weld. Slag protects the molten pool from oxygen and nitrogen, but must be removed before inspection or painting.</p>
+
+<ul>
+<li><strong>Head shape:</strong> One end is a flat chisel blade, the other a sharp cone or point for corners and root passes</li>
+<li><strong>Head steel:</strong> Forged and heat-treated carbon steel, typically hardened to about HRC 50 to 56 at the working tips, with a softer, tougher body</li>
+<li><strong>Handle:</strong> Spring-wire coil or a coil-wrapped steel shank that absorbs shock, or a vinyl-coated handle</li>
+<li><strong>Weight:</strong> Usually 10 to 12 ounces (280 to 340 g)</li>
+</ul>
+
+<p>Always wear safety glasses or a face shield with the helmet up while chipping. Slag fragments are hot and fly at high speed.</p>
+
+<h2>Wire Brushes and Cleaning Tools</h2>
+
+<ul>
+<li><strong>Carbon-steel wire brush:</strong> Cleans mild steel and removes mill scale and rust before welding.</li>
+<li><strong>Stainless-steel brush:</strong> Required for stainless steel and aluminum. A carbon-steel brush deposits iron particles that later rust, ruining stainless corrosion resistance. Keep brushes dedicated by material.</li>
+<li><strong>Brush wheel (cup or knot):</strong> A power version for grinders, rated by maximum RPM stamped on the guard.</li>
+<li><strong>Tip cleaners:</strong> Fine wire files for clearing spatter from MIG nozzles and TIG cups.</li>
+</ul>
+
+<p>Cross-contamination is the most common beginner error in stainless and aluminum welding. Label brushes with paint or tape.</p>
+
+<h2>Welding Pliers (MIG Pliers)</h2>
+
+<p><strong>Welding pliers</strong>, also called MIG pliers, are multi-function pliers designed for gas metal arc welding. They combine several features in one tool:</p>
+
+<ul>
+<li><strong>Hammer face:</strong> A flat head on the back of the pliers for tapping.</li>
+<li><strong>Wire cutter:</strong> Snips welding wire at the correct length.</li>
+<li><strong>Nozzle reamer:</strong> A tapered, spiral-grooved section that clears spatter from the gas nozzle.</li>
+<li><strong>Gripping jaws:</strong> Flat serrated jaws pull wire and handle hot workpieces.</li>
+<li><strong>Contact-tip remover:</strong> A slot sized for M6 threaded tips.</li>
+</ul>
+
+<p>Pliers made from forged Cr-V (chrome vanadium) steel last longest. Cheaper pliers use carbon steel that dulls cutters quickly.</p>
+
+<h2>Clamps, Magnets, and Positioners</h2>
+
+<p>Holding parts accurately before tacking is half of welding.</p>
+
+<table>
+<thead><tr><th>Tool</th><th>Primary Function</th><th>Identification Cue</th><th>Typical Capacity</th></tr></thead>
+<tbody>
+<tr><td>Locking C-clamp</td><td>Pulls parts tight, holds flat plate</td><td>C-shaped frame with over-center locking handle</td><td>2 to 11 in. jaw opening</td></tr>
+<tr><td>Welding magnet (square)</td><td>Holds parts at 45, 90, and 135 degrees</td><td>Arrow- or triangle-shaped ferrite block</td><td>25 to 100 lb pull</td></tr>
+<tr><td>Switchable magnet</td><td>On/off holding with a rotary switch</td><td>Rectangular block with a handle</td><td>Up to 150 lb pull</td></tr>
+<tr><td>Vise grips (locking pliers)</td><td>Holds round and irregular parts</td><td>Adjustable screw, release lever</td><td>5 to 10 in.</td></tr>
+<tr><td>Welding table clamp (fish-mouth)</td><td>Locks part to a slotted table</td><td>Quick-release lever and swivel pad</td><td>2 to 4 in. opening</td></tr>
+<tr><td>Bar clamp</td><td>Holds long assemblies square</td><td>Long bar with sliding jaw</td><td>12 to 72 in.</td></tr>
+<tr><td>Soapstone / silver streak pencil</td><td>Marks hot or dirty steel</td><td>Flat or round chalk-like stick</td><td>N/A</td></tr>
+</tbody>
+</table>
+
+<blockquote>
+<p><strong>Note:</strong> Magnet pull ratings are measured on clean, thick (at least 1/2 in.) mild steel. On thin or painted sheet they can drop by half or more, and heat above about 175 F (80 C) can permanently weaken ferrite magnets.</p>
+</blockquote>
+
+<h2>Measuring and Layout Tools</h2>
+
+<ul>
+<li><strong>Combination square:</strong> Checks 90 and 45 degrees. Quality squares meet DIN 875 grade 1 or 2 tolerance.</li>
+<li><strong>Fillet weld gauge:</strong> Measures leg length and throat of fillet welds, usually in sets from 1/8 to 1 inch.</li>
+<li><strong>Welding gauge (bridge cam):</strong> Measures reinforcement and undercut during inspection, per AWS D1.1.</li>
+<li><strong>Tape measure and scribe:</strong> Layout lines that survive heat better than pencil.</li>
+<li><strong>Center punch:</strong> Marks drill and cut locations in steel.</li>
+</ul>
+
+<h2>PPE Standards: What the Labels Mean</h2>
+
+<p>Personal protective equipment prevents the three main hazards of welding: radiation, heat, and fumes.</p>
+
+<table>
+<thead><tr><th>Item</th><th>Standard</th><th>Key Specification</th></tr></thead>
+<tbody>
+<tr><td>Helmet lens</td><td>ANSI Z87.1, EN 379 / ISO 16321</td><td>Shade 9 to 13 for most arc welding; auto-darkening with optical class 1/1/1/1</td></tr>
+<tr><td>Safety glasses</td><td>ANSI Z87.1+</td><td>High-impact rated, worn under the helmet</td></tr>
+<tr><td>Gloves</td><td>EN 12477 type A (MIG) or B (TIG)</td><td>Cowhide or goatskin leather, Kevlar thread</td></tr>
+<tr><td>Jacket / clothing</td><td>EN ISO 11611 class 1 or 2</td><td>Flame-resistant cotton or leather, no synthetic fabric</td></tr>
+<tr><td>Boots</td><td>ASTM F2413 / EN ISO 20345</td><td>Steel or composite toe, leather uppers, no exposed laces</td></tr>
+<tr><td>Respirator</td><td>NIOSH N95 or P100, ISO 16975</td><td>Required for stainless (hexavalent chromium), galvanized (zinc)</td></tr>
+<tr><td>Hearing protection</td><td>ANSI S3.19 / EN 352</td><td>20 to 30 dB NRR when grinding or chipping</td></tr>
+</tbody>
+</table>
+
+<h3>Choosing the Right Lens Shade</h3>
+
+<p>Shade number rises with arc brightness. Typical choices:</p>
+
+<ul>
+<li><strong>SMAW (stick):</strong> Shade 10 to 14 depending on amperage</li>
+<li><strong>MIG (GMAW):</strong> Shade 10 to 13</li>
+<li><strong>TIG (GTAW):</strong> Shade 9 to 13, lower for low amps</li>
+<li><strong>Plasma cutting:</strong> Shade 8 to 11</li>
+<li><strong>Oxy-fuel brazing:</strong> Shade 3 to 5</li>
+</ul>
+
+<p>Welding without proper shade causes arc eye (photokeratitis), a painful burn that appears several hours after exposure.</p>
+
+<h2>Pre-Weld Safety Checklist</h2>
+
+<ol>
+<li><strong>Inspect the workspace.</strong> Remove flammable materials within 35 feet (11 m), as required by NFPA 51B for hot work.</li>
+<li><strong>Verify ventilation.</strong> Use local exhaust or fume extraction, especially for galvanized or stainless steel.</li>
+<li><strong>Check cables and ground clamp.</strong> Look for cracked insulation and ensure a clean metal-to-metal ground connection.</li>
+<li><strong>Inspect the helmet.</strong> Test auto-darkening function and replace scratched cover lenses.</li>
+<li><strong>Wear PPE in order.</strong> Safety glasses, ear protection, respirator if needed, then helmet and gloves.</li>
+<li><strong>Secure gas cylinders.</strong> Chain upright and cap when not in use.</li>
+<li><strong>Have an extinguisher nearby.</strong> ABC dry chemical, within reach.</li>
+<li><strong>Post a fire watch.</strong> Remain for at least 30 minutes after hot work ends.</li>
+</ol>
+
+<h2>Common Mistakes Beginners Make</h2>
+
+<ul>
+<li><strong>Using a carbon-steel brush on stainless or aluminum.</strong> Dedicate brushes by metal.</li>
+<li><strong>Wearing synthetic clothing.</strong> Polyester melts into skin when hit by sparks.</li>
+<li><strong>Welding galvanized steel without grinding the coating.</strong> Zinc fumes cause metal fume fever.</li>
+<li><strong>Skipping a cover lens.</strong> Spatter pits the main lens and impairs vision.</li>
+<li><strong>Clamping to painted or rusty surfaces.</strong> A poor ground causes erratic arcs.</li>
+</ul>
+
+<blockquote>
+<p><strong>Identify any tool with ToolScan.</strong> Found a spring-handled hammer, a pair of notched pliers, or an odd magnetic block in a garage or estate sale and not sure what it does? Point your phone camera at it and ToolScan identifies it in seconds.</p>
+<p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en">Get it on Google Play</a></strong></p>
+</blockquote>
+
+<h2>Care and Maintenance</h2>
+
+<ul>
+<li><strong>Keep chipping hammer tips sharp.</strong> Dress them lightly on a grinder, avoiding bluing the steel, which softens it.</li>
+<li><strong>Store clamps with threads oiled</strong> and wipe spatter from screws using a brass brush.</li>
+<li><strong>Replace frayed gloves and burned jackets.</strong> Compromised leather offers no protection.</li>
+<li><strong>Store magnets away from heat</strong> and from electronics.</li>
+<li><strong>Clean helmet sensors</strong> with a soft cloth, never solvents.</li>
+</ul>
+
+<h2>Which Tools Do You Actually Need?</h2>
+
+<ul>
+<li><strong>Beginner stick or MIG setup:</strong> Chipping hammer, steel wire brush, welding pliers, two locking C-clamps, magnet squares, and a combination square.</li>
+<li><strong>Stainless and aluminum work:</strong> Add dedicated stainless brushes, a respirator, and a TIG tip cleaner.</li>
+<li><strong>Fabrication shop:</strong> Add a fillet weld gauge set, bar clamps, and a switchable magnet.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is a chipping hammer used for?</h3>
+
+<p>A chipping hammer removes slag from stick and flux-cored welds. One end has a chisel for flat surfaces, and the other has a point for corners.</p>
+
+<h3>What shade lens should I use for MIG welding?</h3>
+
+<p>Shade 10 to 13 is typical for MIG welding, depending on amperage. Auto-darkening helmets conforming to ANSI Z87.1 or EN 379 adjust automatically.</p>
+
+<h3>Why shouldn't I use a carbon-steel brush on stainless steel?</h3>
+
+<p>Carbon-steel bristles leave iron particles in the surface, which rust and break stainless steel's passive chromium oxide layer. Use a dedicated stainless brush.</p>
+
+<h3>What are welding pliers?</h3>
+
+<p>Welding pliers, or MIG pliers, combine wire cutters, a nozzle reamer, gripping jaws, and a hammer face in a single tool for gas metal arc welding.</p>
+
+<h3>Is welding galvanized steel dangerous?</h3>
+
+<p>Yes. Burning the zinc coating releases fumes that cause metal fume fever. Grind the coating off the weld area, ventilate well, and wear a respirator.</p>
+
+<p>Once you know the head shape, jaw design, and standard markings, any tool or PPE item in your welding corner becomes easy to identify and use with confidence.</p>
     `
     }
 ];

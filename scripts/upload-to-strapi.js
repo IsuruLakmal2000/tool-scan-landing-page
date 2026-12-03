@@ -333,6 +333,14 @@ async function run() {
       author: 'Isuru',
       keywords: ['masonry hand tools','notched trowel size guide','margin trowel vs pointing trowel','grout float types','tiling tools identification','ToolScan app'],
       relatedPostIds: ['10', '20', '23']
+    },
+    'welding-hand-tools-ppe-safety-checklist': {
+      slug: 'welding-hand-tools-ppe-safety-checklist',
+      excerpt: 'Identify welding hand tools and PPE: chipping hammers (HRC 50-56), MIG pliers, clamps, magnets and fillet gauges. Includes lens shade charts, ANSI Z87.1, EN 379, EN ISO 11611 standards and an NFPA 51B pre-weld checklist.',
+      date: '2026-12-03',
+      author: 'Isuru',
+      keywords: ['welding hand tools','chipping hammer uses','MIG pliers','welding PPE checklist','welding helmet shade guide','welding tools identification','ToolScan app'],
+      relatedPostIds: ['10', '20', '23', '24']
     }
   };
 
