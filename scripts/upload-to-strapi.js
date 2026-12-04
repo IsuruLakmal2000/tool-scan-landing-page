@@ -341,6 +341,14 @@ async function run() {
       author: 'Isuru',
       keywords: ['welding hand tools','chipping hammer uses','MIG pliers','welding PPE checklist','welding helmet shade guide','welding tools identification','ToolScan app'],
       relatedPostIds: ['10', '20', '23', '24']
+    },
+    'files-rasps-types-cuts-identification-guide': {
+      slug: 'files-rasps-types-cuts-identification-guide',
+      excerpt: 'Identify files and rasps by length, cut grade (bastard, second-cut, smooth), tooth pattern and profile. Includes TPI chart, HRC 62-67 metallurgy, DIN 7261 / ISO 234 standards and care tips.',
+      date: '2026-12-04',
+      author: 'Isuru',
+      keywords: ['file types', 'bastard vs second cut file', 'rasp vs file', 'single cut vs double cut file', 'how to identify files', 'needle files', 'ToolScan app'],
+      relatedPostIds: ['10', '14', '20', '23']
     }
   };
 

@@ -679,7 +679,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 06, 2026',
         author: 'Isuru',
         keywords: ['types of pliers', 'plier identification guide', 'pliers guide', 'hand tool identification', 'ToolScan app'],
-        relatedPostIds: ['3', '6', '11', '21', '23', '24', '25'],
+        relatedPostIds: ['3', '6', '11', '21', '23', '24', '25', '26'],
         content: `
       <p>Open almost any toolbox in the world, and you will find at least one pair of pliers. But take a closer look at a professional mechanic's rolling cart, an electrician's pouch, or a jeweler's bench, and you will realize that "pliers" is not just one tool—it is an entire family of specialized hand tools, each meticulously engineered to grip, cut, twist, bend, or crimp materials under precise mechanical leverage.</p>
 
@@ -1090,7 +1090,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 06, 2026',
         author: 'Isuru',
         keywords: ['woodworking tools for beginners', 'essential carpentry tools', 'hand plane setup', 'Ryoba saw', 'ToolScan app'],
-        relatedPostIds: ['5', '1', '3'],
+        relatedPostIds: ['5', '1', '3', '26'],
         content: `
       <p>Step into any modern woodworking store or scroll through social media makers, and it is easy to believe you need thousands of dollars in stationary cast-iron machinery—a cabinet table saw, an 8-inch jointer, a 15-inch planer, and a dust collection cyclone system—just to build a simple wooden side table or picture frame.</p>
 
@@ -1519,7 +1519,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 15, 2026',
         author: 'Isuru',
         keywords: ['precision measuring tools', 'caliper vs micrometer', 'machinist tools guide', 'dial indicator', 'ToolScan app'],
-        relatedPostIds: ['5', '1', '11', '21', '22', '23', '24', '25'],
+        relatedPostIds: ['5', '1', '11', '21', '22', '23', '24', '25', '26'],
         content: `
       <p>In general carpentry and home repair, a 1/16-inch (1.5mm) discrepancy can often be hidden with wood putty or a gentle tap of a mallet. But in precision machining, engine rebuilding, gunsmithing, and aerospace manufacturing, a discrepancy of 0.001 inches (one-thousandth of an inch, or 25 microns)—less than half the thickness of a human hair—is the difference between an engine running smoothly for 200,000 miles or seizing completely on the test stand.</p>
 
@@ -1943,7 +1943,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 22, 2026',
         author: 'Isuru',
         keywords: ['sheet metal hand tools','aviation snips color code','cleco pliers','hand seamer uses','aviation snips vs tin snips','ToolScan app'],
-        relatedPostIds: ['10', '20', '22', '24', '25'],
+        relatedPostIds: ['10', '20', '22', '24', '25', '26'],
         content: `
 <p><strong>Sheet metal and aviation hand tools</strong> are specialized cutting, bending, and fastening tools designed for thin metal, typically 0.5 mm to 2 mm thick. The three most commonly confused are Cleco pliers (which temporarily clamp sheet metal for riveting), hand seamers (wide-jaw pliers that bend and flatten sheet edges), and aviation snips (compound-leverage shears color-coded for left, right, or straight cuts). Identifying them correctly prevents ruined panels, crushed fingers, and damaged blades.</p>
 
@@ -2506,6 +2506,194 @@ export const blogPosts: BlogPost[] = [
 <p>Yes. Burning the zinc coating releases fumes that cause metal fume fever. Grind the coating off the weld area, ventilate well, and wear a respirator.</p>
 
 <p>Once you know the head shape, jaw design, and standard markings, any tool or PPE item in your welding corner becomes easy to identify and use with confidence.</p>
+    `
+    },
+    {
+        id: '26',
+        slug: 'files-rasps-types-cuts-identification-guide',
+        title: 'Files &amp; Rasps Explained: Bastard vs. Second-Cut vs. Smooth, Single-Cut vs. Double-Cut, and Shapes',
+        excerpt: 'Identify files and rasps by length, cut grade (bastard, second-cut, smooth), tooth pattern and profile. Includes TPI chart, HRC 62-67 metallurgy, DIN 7261 / ISO 234 standards and care tips.',
+        date: 'December 4, 2026',
+        author: 'Isuru',
+        keywords: ['file types', 'bastard vs second cut file', 'rasp vs file', 'single cut vs double cut file', 'how to identify files', 'needle files', 'ToolScan app'],
+        relatedPostIds: ['10', '14', '20', '23'],
+        content: `
+<p><strong>Files and rasps</strong> are hardened steel hand tools with rows of parallel teeth, used to remove small amounts of material from metal, wood, and plastic by abrasion. A file's identity comes from four features: its length, its shape (flat, half-round, round, square, triangle), its cut (bastard, second-cut, smooth), and its tooth pattern (single-cut, double-cut, curved, or rasp). Most quality files are made from high-carbon steel hardened to about HRC 62 to 67.</p>
+
+<figure>
+
+<img src="/assets/blog/mystery-tools-illustration.jpg" alt="Hand-drawn technical illustration of mystery hand tools including files and rasps with tapered tangs" />
+
+<figcaption>Figure 1: Files are easy to overlook in a mixed tool drawer. A tapered tang, parallel teeth, and a rectangular or curved cross-section are the key identification cues.</figcaption>
+
+</figure>
+
+<h2>Why Files Are Hard to Identify</h2>
+
+<p>A drawer of old files looks like a drawer of identical grey strips. Rust hides the teeth, wooden handles are missing, and the maker's stamp is often worn off. Yet a bastard file used on soft pine behaves very differently from a smooth file used to deburr hardened steel, and using the wrong one clogs teeth or dulls the tool within minutes.</p>
+
+<p>If you inherited a bundle of tapered steel bars with a pointed end on one side, they almost certainly belong in this family. The sections below break them down by cut, tooth pattern, and profile.</p>
+
+<h2>The Anatomy of a File</h2>
+
+<p>Every standard file has the same parts:</p>
+
+<ul>
+<li><strong>Tang:</strong> The tapered, pointed end that fits into a handle. It is left softer than the body so it does not shatter under side load.</li>
+<li><strong>Heel:</strong> The shoulder where the toothed body begins.</li>
+<li><strong>Face:</strong> The wide toothed surface. Most files cut on both faces and often on the edges.</li>
+<li><strong>Edge:</strong> The narrow side. A "safe edge" has no teeth so you can file into a corner without damaging the adjoining surface.</li>
+<li><strong>Point:</strong> The tip opposite the tang.</li>
+</ul>
+
+<p>Length is measured from heel to point, excluding the tang. Common sizes are 4, 6, 8, 10, 12, and 14 inches (100 to 350 mm).</p>
+
+<h2>Cut Grades: Bastard, Second-Cut, and Smooth</h2>
+
+<p>The "cut" describes tooth coarseness relative to length. Coarseness is measured in teeth per inch (TPI), and a longer file of the same grade has fewer, larger teeth. American Pattern files are graded as follows:</p>
+
+<table>
+<thead><tr><th>Cut Grade</th><th>Typical TPI (8 in. file)</th><th>Primary Use</th><th>Surface Finish</th></tr></thead>
+<tbody>
+<tr><td>Coarse</td><td>20 to 26</td><td>Rapid stock removal on soft metals and wood</td><td>Very rough</td></tr>
+<tr><td>Bastard</td><td>26 to 32</td><td>General shaping, heavy removal on steel</td><td>Rough</td></tr>
+<tr><td>Second-cut</td><td>36 to 42</td><td>Intermediate shaping, sharpening tools</td><td>Medium</td></tr>
+<tr><td>Smooth</td><td>50 to 60</td><td>Finishing, light deburring</td><td>Fine</td></tr>
+<tr><td>Dead smooth</td><td>80 to 100</td><td>Final polishing, tool-room work</td><td>Very fine</td></tr>
+</tbody>
+</table>
+
+<p>European files follow the Swiss or DIN system, where cuts are numbered from 00 (very coarse) to 6 (very fine). DIN 7261 and ISO 234 cover dimensions and cut classes for general files.</p>
+
+<h2>Single-Cut vs. Double-Cut vs. Curved vs. Rasp</h2>
+
+<p>Tooth geometry determines how the file removes material and how it clogs.</p>
+
+<ul>
+<li><strong>Single-cut:</strong> One set of parallel teeth angled about 65 to 85 degrees to the centerline. These produce a smooth finish and are the standard for sharpening saws, knives, and mower blades.</li>
+<li><strong>Double-cut:</strong> A second set of teeth cut over the first at a different angle (usually 45 degrees). This breaks chips into small pieces and removes material fast. Best for general steel and iron work.</li>
+<li><strong>Curved-tooth (milled):</strong> Teeth are milled into arcs, giving a "Vixen" file that cuts aluminum, brass, and body filler with minimal clogging.</li>
+<li><strong>Rasp cut:</strong> Individually raised, pointed teeth punched from the surface. Rasps are designed for wood, horn, and leather, where continuous teeth would clog.</li>
+</ul>
+
+<blockquote>
+<p><strong>Note:</strong> Rasps and files look similar but are not interchangeable. Rasp teeth are discrete points designed for soft, fibrous materials. A rasp on steel will skip, and a file on wood will fill up instantly.</p>
+</blockquote>
+
+<h2>Shapes and Profiles</h2>
+
+<p>The cross-section decides which jobs a file can do.</p>
+
+<ul>
+<li><strong>Flat:</strong> Rectangular and tapered in width and thickness. The general-purpose workhorse for flat surfaces and outside curves.</li>
+<li><strong>Mill:</strong> Parallel-edged, single-cut, usually with one safe edge. Used for sharpening and draw filing.</li>
+<li><strong>Half-round:</strong> One flat face and one curved face. Handles both flat surfaces and inside curves.</li>
+<li><strong>Round:</strong> Circular, often tapered ("rat-tail"). Enlarges holes and files concave radii.</li>
+<li><strong>Square:</strong> Four flat faces. Cleans slots, keyways, and square holes.</li>
+<li><strong>Three-square (triangular):</strong> 60-degree corners. Files internal angles and sharpens handsaws and chainsaw cutters.</li>
+<li><strong>Knife:</strong> Wedge-shaped. Reaches into narrow grooves and sharp corners.</li>
+<li><strong>Pillar:</strong> Thin and rectangular with parallel edges. Used for slots.</li>
+<li><strong>Needle files:</strong> Small precision files, 140 to 180 mm long, used by jewelers, model makers, and instrument repair.</li>
+</ul>
+
+<h2>Rasp Types for Woodworking</h2>
+
+<p>Woodworkers distinguish between several rasps:</p>
+
+<table>
+<thead><tr><th>Rasp Type</th><th>Tooth Style</th><th>Typical Length</th><th>Best For</th></tr></thead>
+<tbody>
+<tr><td>Cabinet rasp</td><td>Coarse, hand-stitched or machine-cut</td><td>8 to 10 in.</td><td>Fast shaping of furniture parts</td></tr>
+<tr><td>Patternmaker's rasp</td><td>Fine, uniform</td><td>8 to 10 in.</td><td>Smooth curves, carving finish</td></tr>
+<tr><td>Hand-stitched rasp</td><td>Random tooth layout</td><td>8 to 12 in.</td><td>Clean cuts without ridges, premium quality</td></tr>
+<tr><td>Farrier's rasp</td><td>Combination file and rasp</td><td>14 in.</td><td>Trimming horse hooves</td></tr>
+<tr><td>Surform (planer file)</td><td>Perforated sheet blade</td><td>10 in.</td><td>Rapid stock removal on wood and plastics</td></tr>
+</tbody>
+</table>
+
+<p>Hand-stitched rasps use randomly punched teeth that leave a smooth, scratch-free surface. Machine-cut rasps leave parallel ridges that need follow-up sanding.</p>
+
+<h2>Metallurgy: What Makes a File Hard</h2>
+
+<p>Most files are forged or milled from high-carbon tool steel, such as 1095 or W1, containing about 0.95 to 1.2 percent carbon. After the teeth are cut, files are quenched and tempered to roughly HRC 62 to 67, harder than most workpieces. That hardness is also why files are brittle: dropping a file on concrete or using it as a pry bar can snap it. Cheaper imports may be case-hardened only, which wears out quickly.</p>
+
+<p>Proper test: A genuine hard file will skate off a hardened steel drill bit without leaving a mark, while a soft file will bite in. Do not test on tools you care about.</p>
+
+<h2>Identifying Antique and Unmarked Files</h2>
+
+<p>When a file has no clear brand, check these features:</p>
+
+<ol>
+<li><strong>Tang shape and length.</strong> Antique files have long, round-tapered tangs; modern ones have short, square tangs.</li>
+<li><strong>Tooth regularity.</strong> Hand-cut teeth look slightly uneven under a magnifier, while machine-cut teeth are uniform.</li>
+<li><strong>Stamp location.</strong> Brands such as Nicholson, Simonds, Heller, and Bahco usually stamp the heel or the tang shoulder.</li>
+<li><strong>Material color.</strong> Heavy black oxide indicates forging scale; a bright finish suggests a modern ground blank.</li>
+<li><strong>Edge cut.</strong> A safe edge indicates a file for tool-sharpening or fine joinery work.</li>
+</ol>
+
+<h2>How to Use a File Properly</h2>
+
+<ul>
+<li><strong>Secure the work.</strong> Clamp it in a vise at elbow height so the file is horizontal.</li>
+<li><strong>Fit a handle.</strong> An unhandled tang can puncture the palm. Use a handle that fits snugly.</li>
+<li><strong>Cut on the push stroke only.</strong> File teeth angle forward. Lift or unload the file on the return stroke.</li>
+<li><strong>Use steady, moderate pressure.</strong> Too much pressure clogs teeth, too little burnishes the surface.</li>
+<li><strong>Draw filing for finish.</strong> Hold the file across the work with both hands and slide it sideways for a flat, refined finish.</li>
+</ul>
+
+<h2>Cleaning and Care</h2>
+
+<p>Teeth that load with metal fillings (called pinning) scratch the work. To prevent and fix it:</p>
+
+<ul>
+<li>Rub chalk on the file before use on soft metals such as aluminum, brass, and lead.</li>
+<li>Clean with a <strong>file card</strong>, a stiff brush with short steel bristles, along the teeth direction.</li>
+<li>Use a brass pick or a sharpened nail to remove stubborn pins.</li>
+<li>Store files separately or in tool rolls. Files that rub together dull each other.</li>
+<li>Keep them dry. Light oil or a rust inhibitor prevents corrosion that destroys teeth.</li>
+</ul>
+
+<blockquote>
+<p><strong>Identify any tool with ToolScan.</strong> Found a bundle of rusty files, an unmarked rasp, or a strange tapered tool at an estate sale or in a garage? Point your phone camera at it and ToolScan identifies it in seconds, including its type, use, and typical value.</p>
+<p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en">Get it on Google Play</a></strong></p>
+</blockquote>
+
+<h2>Which Files Do You Actually Need?</h2>
+
+<ul>
+<li><strong>Home workshop starter set:</strong> 10 in. flat bastard, 8 in. half-round second-cut, 6 in. round, and a 10 in. mill bastard for sharpening.</li>
+<li><strong>Woodworking:</strong> Cabinet rasp, patternmaker's rasp, and a half-round file for finishing.</li>
+<li><strong>Metalworking:</strong> Double-cut flat, three-square, square, needle file set, and a file card.</li>
+<li><strong>Sharpening:</strong> Single-cut mill bastard for saws, axes, and mower blades, plus a taper saw file for handsaws.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is the difference between a file and a rasp?</h3>
+
+<p>A file has continuous parallel ridges of teeth and is made for metal and fine wood work. A rasp has individual, raised, pointed teeth and is built for fast removal on wood, horn, and soft materials.</p>
+
+<h3>What does bastard cut mean on a file?</h3>
+
+<p>Bastard cut is a medium-coarse tooth grade, typically 26 to 32 teeth per inch on an 8 in. file. It is the common general-purpose choice for rough shaping of steel and for tool sharpening.</p>
+
+<h3>How hard is a file?</h3>
+
+<p>Quality files are hardened to about HRC 62 to 67, harder than almost any workpiece steel, which allows them to cut it.</p>
+
+<h3>Why does my file leave scratches?</h3>
+
+<p>Scratches usually come from teeth pinned with filings. Clean the file with a file card and chalk it before use on soft metals.</p>
+
+<h3>Can I sharpen a file?</h3>
+
+<p>Not effectively at home. Dull files can be re-cut by industrial processes or acid-etched, but it is usually cheaper to replace them.</p>
+
+<h3>Which file should I use to sharpen a chainsaw?</h3>
+
+<p>Use a round file matched to the chain pitch, usually 5/32, 3/16, or 7/32 in. (4.0, 4.8, or 5.5 mm).</p>
+
+<p>Once you know the cut, tooth pattern, and profile, any file or rasp in your toolbox becomes easy to identify and use with confidence.</p>
     `
     }
 ];
