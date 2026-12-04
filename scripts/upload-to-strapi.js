@@ -349,6 +349,14 @@ async function run() {
       author: 'Isuru',
       keywords: ['file types', 'bastard vs second cut file', 'rasp vs file', 'single cut vs double cut file', 'how to identify files', 'needle files', 'ToolScan app'],
       relatedPostIds: ['10', '14', '20', '23']
+    },
+    'drill-bits-types-identification-guide': {
+      slug: 'drill-bits-types-identification-guide',
+      excerpt: 'Identify every drill bit type by tip geometry, flute angle, shank profile, and steel alloy. Compare 118° vs. 135° split-point twist bits, brad-point, Forstner, step, and SDS masonry bits with HRC hardness and DIN 338 / ANSI B94.11M specs.',
+      date: '2026-12-04',
+      author: 'Isuru',
+      keywords: ['drill bit types', 'how to identify drill bits', '118 vs 135 degree drill bit', 'forstner vs brad point bit', 'HSS vs cobalt drill bits', 'SDS plus vs SDS max', 'ToolScan app'],
+      relatedPostIds: ['16', '20', '23', '26']
     }
   };
 

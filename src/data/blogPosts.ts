@@ -1230,7 +1230,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 06, 2026',
         author: 'Isuru',
         keywords: ['impact driver vs drill', 'when to use an impact driver', 'cordless drill guide', 'power tool comparison', 'ToolScan app'],
-        relatedPostIds: ['3', '11', '4'],
+        relatedPostIds: ['3', '11', '4', '27'],
         content: `
       <p>If you walk into any hardware store or browse cordless tool kits online, you will almost certainly see combo kits pairing two tools that look remarkably alike: a <strong>cordless drill/driver</strong> and an <strong>impact driver</strong>. Both are pistol-grip, battery-powered power tools, both spin clockwise and counter-clockwise, and both drive screws.</p>
 
@@ -1519,7 +1519,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 15, 2026',
         author: 'Isuru',
         keywords: ['precision measuring tools', 'caliper vs micrometer', 'machinist tools guide', 'dial indicator', 'ToolScan app'],
-        relatedPostIds: ['5', '1', '11', '21', '22', '23', '24', '25', '26'],
+        relatedPostIds: ['5', '1', '11', '21', '22', '23', '24', '25', '26', '27'],
         content: `
       <p>In general carpentry and home repair, a 1/16-inch (1.5mm) discrepancy can often be hidden with wood putty or a gentle tap of a mallet. But in precision machining, engine rebuilding, gunsmithing, and aerospace manufacturing, a discrepancy of 0.001 inches (one-thousandth of an inch, or 25 microns)—less than half the thickness of a human hair—is the difference between an engine running smoothly for 200,000 miles or seizing completely on the test stand.</p>
 
@@ -1943,7 +1943,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 22, 2026',
         author: 'Isuru',
         keywords: ['sheet metal hand tools','aviation snips color code','cleco pliers','hand seamer uses','aviation snips vs tin snips','ToolScan app'],
-        relatedPostIds: ['10', '20', '22', '24', '25', '26'],
+        relatedPostIds: ['10', '20', '22', '24', '25', '26', '27'],
         content: `
 <p><strong>Sheet metal and aviation hand tools</strong> are specialized cutting, bending, and fastening tools designed for thin metal, typically 0.5 mm to 2 mm thick. The three most commonly confused are Cleco pliers (which temporarily clamp sheet metal for riveting), hand seamers (wide-jaw pliers that bend and flatten sheet edges), and aviation snips (compound-leverage shears color-coded for left, right, or straight cuts). Identifying them correctly prevents ruined panels, crushed fingers, and damaged blades.</p>
 
@@ -2516,7 +2516,7 @@ export const blogPosts: BlogPost[] = [
         date: 'December 4, 2026',
         author: 'Isuru',
         keywords: ['file types', 'bastard vs second cut file', 'rasp vs file', 'single cut vs double cut file', 'how to identify files', 'needle files', 'ToolScan app'],
-        relatedPostIds: ['10', '14', '20', '23'],
+        relatedPostIds: ['10', '14', '20', '23', '27'],
         content: `
 <p><strong>Files and rasps</strong> are hardened steel hand tools with rows of parallel teeth, used to remove small amounts of material from metal, wood, and plastic by abrasion. A file's identity comes from four features: its length, its shape (flat, half-round, round, square, triangle), its cut (bastard, second-cut, smooth), and its tooth pattern (single-cut, double-cut, curved, or rasp). Most quality files are made from high-carbon steel hardened to about HRC 62 to 67.</p>
 
@@ -2694,6 +2694,215 @@ export const blogPosts: BlogPost[] = [
 <p>Use a round file matched to the chain pitch, usually 5/32, 3/16, or 7/32 in. (4.0, 4.8, or 5.5 mm).</p>
 
 <p>Once you know the cut, tooth pattern, and profile, any file or rasp in your toolbox becomes easy to identify and use with confidence.</p>
+    `
+    },
+    {
+        id: '27',
+        slug: 'drill-bits-types-identification-guide',
+        title: 'Drill Bits & Hole Cutters Explained: Twist, Brad-Point, Forstner, Step, and Masonry Bits',
+        excerpt: 'Identify every drill bit type by tip geometry, flute angle, shank profile, and steel alloy. Compare 118° vs. 135° split-point twist bits, brad-point, Forstner, step, and SDS masonry bits with HRC hardness and DIN 338 / ANSI B94.11M specs.',
+        date: 'December 4, 2026',
+        author: 'Isuru',
+        keywords: ['drill bit types', 'how to identify drill bits', '118 vs 135 degree drill bit', 'forstner vs brad point bit', 'HSS vs cobalt drill bits', 'SDS plus vs SDS max', 'ToolScan app'],
+        relatedPostIds: ['16', '20', '23', '26'],
+        content: `
+<p><strong>Drill bits and hole cutters</strong> are rotary cutting tools designed to bore cylindrical holes into metal, wood, masonry, plastic, and composite materials. Every bit is identified by four physical features: its <strong>tip geometry</strong> (split-point, brad-point, flat-bottom, stepped, or carbide wedge), its <strong>flute helix angle</strong>, its <strong>shank profile</strong> (round, hex, reduced, or SDS), and its <strong>steel alloy or coating</strong>—ranging from M2 high-speed steel (HRC 62–65) to brazed tungsten carbide.</p>
+
+<figure>
+<img src="/assets/blog/unusual-tools-illustration.jpg" alt="Hand-drawn technical illustration of specialty workshop tools, rotary cutters, and precision identification geometries" />
+<figcaption>Figure 1: Loose drill bits and rotary cutters look nearly identical at a glance, yet small differences in tip angle, flute pitch, and shank grooves completely change which material they cut.</figcaption>
+</figure>
+
+<h2>Why Loose Drill Bits Are Hard to Identify</h2>
+
+<p>Almost every garage has a coffee can or plastic tray filled with orphaned drill bits. Once the thin laser-etched or stamped markings on the shank wear away inside a 3-jaw chuck, a bright steel twist bit looks identical to a cobalt bit, a wood-only brad-point bit, or a slow-spiral brass bit.</p>
+
+<p>Using the wrong one causes immediate trouble. Driving a 118-degree carbon-steel bit into 304 stainless steel burns the cutting lips within seconds and work-hardens the metal underneath. Running a standard twist bit into acrylic grabs and cracks the sheet. Pushing a non-hammer twist bit into concrete melts the tip. Learning to read tip geometry, flute pitch, shank style, and metallurgy solves the puzzle in under thirty seconds.</p>
+
+<h2>Anatomy of a Drill Bit</h2>
+
+<p>Regardless of whether a bit cuts timber or titanium, standard fluted bits share five structural zones:</p>
+
+<ul>
+<li><strong>Point (Tip):</strong> The business end. It includes the <strong>chisel edge</strong> (the flat web at the very center), the <strong>cutting lips</strong> (the two angled edges that shear material), and the <strong>lip relief angle</strong> behind them so the heel does not rub.</li>
+<li><strong>Body and Flutes:</strong> The helical grooves ground or rolled along the shaft. Flutes evacuate chips and carry cutting fluid down to the tip.</li>
+<li><strong>Margin and Land:</strong> The narrow raised strip along the outer edge of each flute is the margin; it guides the bit straight in the hole and defines its exact diameter.</li>
+<li><strong>Web:</strong> The central metal spine separating the flutes. A thicker web increases rigidity for heavy-duty metal drilling.</li>
+<li><strong>Shank:</strong> The smooth, un-fluted rear section held by the chuck or collet.</li>
+</ul>
+
+<p>Overall proportions are governed by international length standards. <strong>DIN 338</strong> (and <strong>ANSI/ASME B94.11M</strong> jobber length) defines the everyday workshop standard, where flute length is roughly 9 to 12 times the bit diameter. <strong>DIN 1897</strong> specifies stub (screw-machine) bits for rigid CNC or tight-clearance work, while <strong>DIN 340</strong> covers long-series bits for deep holes.</p>
+
+<h2>Major Drill Bit Types and How to Tell Them Apart</h2>
+
+<h3>1. Twist Drill Bits (118° Standard vs. 135° Split-Point)</h3>
+
+<p>The twist bit is the universal spiral-fluted bit invented by Stephen A. Morse in 1861. Its most important identification cue is the <strong>point angle</strong> at the tip:</p>
+
+<ul>
+<li><strong>118-degree standard chisel-point:</strong> Steeper, pointier tip with a flat chisel edge at the dead center. Best for softwoods, hardwoods, plastics, and mild carbon steel. Because the chisel edge pushes rather than cuts, it tends to "walk" across smooth metal unless you mark the spot with a center punch first.</li>
+<li><strong>135-degree split-point:</strong> Noticeably flatter tip with secondary relief grinds cut into the center web, creating four sharp cutting edges right at the nose. It self-centers immediately on curved pipes, sheet metal, and hardened alloys without walking, and requires less axial thrust.</li>
+</ul>
+
+<h3>2. Brad-Point (Dowel) Bits</h3>
+
+<p>Built strictly for wood and soft composites, a brad-point bit has a <strong>sharp needle-like center spur</strong> flanked by <strong>two raised outer cutting spurs</strong> at the perimeter of the flute. Those outer spurs sever wood fibers cleanly around the circumference before the inner lips scoop out the waste, preventing tear-out on veneer and plywood. If you put a brad-point bit against steel, the delicate outer spurs snap immediately.</p>
+
+<h3>3. Spade (Paddle) Bits</h3>
+
+<p>A flat, paddle-shaped steel blade welded or forged onto a 1/4-inch hex or round shaft, typically covering diameters from 3/8 inch (10 mm) to 1-1/2 inches (38 mm). A center point locates the hole while flat wings scrape wood away. Better modern versions feature angled outer spurs or a threaded self-feeding tip. They cut fast rough holes for framing, electrical wiring, and plumbing, not fine joinery.</p>
+
+<h3>4. Auger Bits</h3>
+
+<p>Designed for deep timber boring, an auger bit combines a <strong>threaded conical lead screw</strong> at the tip with a single or double cutting spur and a wide, deep single-helix flute (often a solid-center Irwin pattern or hollow-center Jennings pattern). The lead screw pulls the bit forward through thick beams without heavy operator pressure. Vintage hand-brace augers have a <strong>tapered square tang</strong> instead of a round or hex shank.</p>
+
+<h3>5. Forstner Bits</h3>
+
+<p>Named after Benjamin Forstner (patented in 1874), this bit looks like a miniature circular saw cup mounted on a shank. A <strong>continuous circular rim</strong> guides the bit while two radial chipper blades clear the interior, leaving a <strong>glass-smooth flat-bottomed hole</strong> with zero tear-out. Because the outer rim guides the cut rather than a center screw, a Forstner bit can drill overlapping holes, angled pocket holes, and partial edge notches—ideal for concealed Euro-style cabinet hinges (commonly 35 mm).</p>
+
+<h3>6. Step Drill Bits (Unibit)</h3>
+
+<p>A conical, stepped bit with one or two straight or spiral flutes. Each cylindrical tier increases in diameter in fixed increments—commonly <strong>1/32 inch (0.8 mm)</strong> or <strong>2 mm</strong> steps, laser-marked in the flute. Step bits are engineered for thin sheet metal (up to ~3 mm / 11 gauge), electrical enclosures, and HVAC ducting. Traditional twist bits grab and rip thin sheet metal into jagged triangles; a step bit keeps the hole circular and automatically chamfers the edge of the previous step.</p>
+
+<h3>7. Masonry, Hammer, and SDS Bits</h3>
+
+<p>Masonry bits are easy to spot by their <strong>brazed tungsten carbide wedge or four-cutter cross tip</strong> that sits slightly wider than the steel body. That overhang creates clearance for dust evacuation in concrete, brick, and mortar. Never sharpen a standard masonry bit like a metal bit—the tip is meant to pulverize brittle aggregate under percussion rather than shear metal chips.</p>
+
+<h3>8. Glass and Tile Bits</h3>
+
+<p>True glass and porcelain bits have <strong>no helical flutes</strong>. Instead, they feature either a <strong>spear-point (arrowhead) tungsten carbide tip</strong> brazed onto a cylindrical shaft, or a hollow <strong>electroplated diamond core</strong> rim. Both grind slowly with water cooling rather than cutting chips.</p>
+
+<h3>9. Countersinks and Counterbores</h3>
+
+<ul>
+<li><strong>Countersinks</strong> have conical fluted heads (most commonly <strong>82 degrees</strong> for Imperial flat-head screws, <strong>90 degrees</strong> for Metric screws, and <strong>100 degrees</strong> for aerospace rivets) to seat screw heads flush.</li>
+<li><strong>Counterbores</strong> have a smooth <strong>cylindrical pilot pin</strong> ahead of a flat-bottomed cutting head, creating a stepped recess so socket-head cap screws sit below the surface.</li>
+</ul>
+
+<h2>Drill Bit Identification Comparison Table</h2>
+
+<table>
+<thead><tr><th>Bit Type</th><th>Tip Geometry</th><th>Primary Material</th><th>Typical Shank</th><th>Instant Identification Cue</th></tr></thead>
+<tbody>
+<tr><td>Twist (118°)</td><td>Pointed chisel edge</td><td>Wood, plastic, mild steel</td><td>Round or 1/4" hex</td><td>Classic spiral flutes, pointy cone tip</td></tr>
+<tr><td>Twist (135° Split)</td><td>Flat self-centering split</td><td>Stainless steel, alloy steel</td><td>Round or 3-flat</td><td>Flatter cone with notched center web</td></tr>
+<tr><td>Brad-Point</td><td>Center needle + 2 outer spurs</td><td>Hardwood, softwood, MDF</td><td>Round or 1/4" hex</td><td>Three distinct points at the tip ("W" profile)</td></tr>
+<tr><td>Spade (Paddle)</td><td>Flat blade with center point</td><td>Rough timber framing</td><td>1/4" hex or round</td><td>Flat wide paddle head on narrow shaft</td></tr>
+<tr><td>Forstner</td><td>Circular rim + radial chippers</td><td>Cabinetry, hinge pockets</td><td>3/8" round or hex</td><td>Hollow cup-like head; cuts flat bottoms</td></tr>
+<tr><td>Step Drill (Unibit)</td><td>Conical stepped tiers</td><td>Sheet metal, electrical boxes</td><td>1/4" hex or 3-flat</td><td>Christmas-tree cone with size steps</td></tr>
+<tr><td>Masonry / Concrete</td><td>Brazed carbide wedge or cross</td><td>Brick, block, poured concrete</td><td>Round, hex, SDS-Plus/Max</td><td>Wider blunt carbide wing brazed to tip</td></tr>
+<tr><td>Glass / Tile</td><td>Spear-point or diamond ring</td><td>Ceramic, porcelain, glass</td><td>Round or 3-flat</td><td>Flute-less arrowhead or grit-coated tube</td></tr>
+</tbody>
+</table>
+
+<h2>Metallurgy, Hardness, and Coatings: Reading the Metal</h2>
+
+<p>Two twist bits with identical 135-degree geometry behave completely differently depending on the steel inside and the surface coating outside.</p>
+
+<ul>
+<li><strong>High-Carbon Steel (HCS):</strong> Typically 0.80% to 1.00% carbon, heat-treated to <strong>HRC 56–62</strong>. Economical and easy to resharpen, but it loses its temper (softens permanently) if friction pushes tip temperature past roughly <strong>200°C (400°F)</strong>. Strictly for wood and soft plastics.</li>
+<li><strong>M2 High-Speed Steel (HSS):</strong> Alloyed with tungsten (~6%), molybdenum (~5%), chromium (~4%), and vanadium (~2%), hardened to <strong>HRC 62–65</strong>. Retains cutting hardness up to about <strong>600°C (1,100°F)</strong>, making it the baseline standard for general metal drilling.</li>
+<li><strong>M35 Cobalt (HSS-Co 5%):</strong> Adds 5% cobalt throughout the entire steel matrix, pushing hardness to <strong>HRC 65–67</strong>. Because the cobalt is alloyed into the base steel rather than painted on as a thin film, M35 bits survive repeated resharpening and excel in <strong>304/316 stainless steel</strong> and cast iron. Look for a characteristic <strong>warm bronze-straw tint</strong> and "HSS-Co" or "5% Co" stamped on the shank.</li>
+<li><strong>M42 Cobalt (HSS-Co 8%):</strong> Steps up to 8% cobalt at <strong>HRC 67–69</strong>, built for aerospace superalloys (Inconel, titanium) and high-tensile steels. More brittle than M2, so it demands rigid drill presses rather than wobbly handheld drilling.</li>
+<li><strong>Tungsten Carbide (WC-Co):</strong> Sintered carbide tips or solid carbide micro-drills reach <strong>HRA 89–92</strong> (roughly equivalent to <strong>HRC 72+</strong>). Nearly immune to abrasive wear, though brittle under lateral bending.</li>
+</ul>
+
+<table>
+<thead><tr><th>Steel Grade / Coating</th><th>Typical Hardness</th><th>Heat Limit</th><th>Best Workpiece</th><th>Visual &amp; Color Cue</th></tr></thead>
+<tbody>
+<tr><td>High-Carbon Steel (HCS)</td><td>HRC 56–62</td><td>~200°C (400°F)</td><td>Wood, soft plastic</td><td>Plain bright steel; found in wood/brad sets</td></tr>
+<tr><td>M2 HSS (Bright)</td><td>HRC 62–65</td><td>~600°C (1,100°F)</td><td>Aluminum, mild steel, brass</td><td>Polished silver flutes</td></tr>
+<tr><td>M2 HSS + Black Oxide</td><td>HRC 62–65 (base)</td><td>~600°C (1,100°F)</td><td>Carbon steel, iron</td><td>Matte charcoal-black finish</td></tr>
+<tr><td>M2 HSS + TiN Coating</td><td>~2,300 HV surface</td><td>~600°C (1,100°F)</td><td>General metal production</td><td>Bright metallic gold finish</td></tr>
+<tr><td>M35 Cobalt (5% Co)</td><td>HRC 65–67</td><td>~650°C (1,200°F)</td><td>Stainless steel, hard alloy</td><td>Warm bronze-gold tint; stamped "Co"</td></tr>
+<tr><td>M42 Cobalt (8% Co)</td><td>HRC 67–69</td><td>~675°C (1,250°F)</td><td>Titanium, Inconel, tool steel</td><td>Ground straw-bronze; precision CNC flutes</td></tr>
+<tr><td>TiAlN Coated Carbide</td><td>~3,000–3,300 HV</td><td>~800°C (1,470°F)</td><td>Hardened steel, dry CNC</td><td>Deep violet-gray / bronze sheen</td></tr>
+</tbody>
+</table>
+
+<blockquote>
+<p><strong>Important distinction:</strong> A bright gold <strong>Titanium Nitride (TiN)</strong> coated HSS bit is <em>not</em> a solid titanium bit, nor is it a cobalt bit. Once you grind the tip to sharpen a TiN bit, the 2–4 micron gold film disappears at the cutting edge, leaving standard M2 HSS underneath.</p>
+</blockquote>
+
+<h2>Standards, Shank Profiles, and Sizing Systems</h2>
+
+<h3>Shank Profiles</h3>
+
+<ul>
+<li><strong>Cylindrical (Straight) Shank:</strong> Standard up to 13 mm (1/2 inch). Precision ground bits typically meet <strong>h8 diameter tolerance</strong> (for example, +0.000 / -0.022 mm on a 6–10 mm shaft).</li>
+<li><strong>Three-Flat Shank:</strong> Ground with three 120-degree flats so high-torque bits (3/8" and 1/2") do not spin inside a 3-jaw chuck.</li>
+<li><strong>1/4" Hex Impact Shank (ISO 1173 E6.3):</strong> Features a quick-change detent groove for impact drivers and quick-release collets.</li>
+<li><strong>Reduced-Shank (Silver &amp; Deming):</strong> Bits larger than 1/2 inch (9/16" up to 1-1/2") stepped down to a 1/2-inch shank so they fit standard 1/2-inch drill chucks.</li>
+<li><strong>SDS-Plus vs. SDS-Max:</strong> Proprietary slotted shanks (<em>Steck-Dreh-Sitzt</em>) for rotary hammers that let the bit reciprocate axially while locking rotationally. <strong>SDS-Plus</strong> uses a <strong>10 mm shank</strong> with two open driving grooves and two closed ball-lock grooves. <strong>SDS-Max</strong> uses an <strong>18 mm shank</strong> with three open grooves and two locking grooves for heavy demolition and anchor boring.</li>
+<li><strong>Morse Taper (MT1–MT5):</strong> Self-holding conical shanks (approx. 1:20 taper) found on vintage drill presses, radial drills, and lathe tailstocks.</li>
+</ul>
+
+<h3>Sizing Systems</h3>
+
+<p>Loose North American metalworking bits follow four overlapping sizing conventions under <strong>ANSI/ASME B94.11M</strong> and <strong>DIN 338</strong>:</p>
+
+<ol>
+<li><strong>Fractional:</strong> 1/64 inch increments from 1/64" (0.0156") upward.</li>
+<li><strong>Numbered (Wire Gauge):</strong> Runs inversely from <strong>#1 (0.2280" / 5.79 mm)</strong> down to <strong>#80 (0.0135" / 0.34 mm)</strong>—critical for matching tap drill sizes.</li>
+<li><strong>Lettered:</strong> Runs from <strong>A (0.2340" / 5.94 mm)</strong> up to <strong>Z (0.4130" / 10.49 mm)</strong>.</li>
+<li><strong>Metric (DIN 338):</strong> Graded in 0.1 mm or 0.5 mm steps (for example, 3.3 mm for an M4×0.7 tap, 8.5 mm for M10×1.5).</li>
+</ol>
+
+<h2>How to Identify an Unmarked Mystery Drill Bit (5-Step Field Check)</h2>
+
+<ol>
+<li><strong>Read the tip first.</strong> Spurs mean wood (brad-point); a wide brazed wedge means masonry; a 135° split-point means hard metal; a flat cup means Forstner.</li>
+<li><strong>Check the flute helix angle.</strong> Standard <strong>Type N</strong> flutes spiral around <strong>25°–32°</strong>. Very shallow, nearly straight flutes (<strong>Type H, 12°–16°</strong>) are designed for <strong>brass, bronze, and acrylic</strong> so the bit does not self-feed and shatter the workpiece. Steep, wide <strong>Type W parabolic flutes (35°–40°)</strong> evacuate gummy chips from deep aluminum holes.</li>
+<li><strong>Inspect the manufacturing method.</strong> Precision <strong>CNC-ground</strong> flutes have crisp, mirror-smooth edges and higher concentricity (within ~0.05 mm); cheaper <strong>roll-forged</strong> bits show darker rolled scale and slightly rounded flute borders.</li>
+<li><strong>Examine the shank.</strong> Count the grooves (4 grooves at 10 mm = SDS-Plus; 5 grooves at 18 mm = SDS-Max; square tapered tang = antique brace auger).</li>
+<li><strong>Measure the smooth shank with calipers.</strong> Always measure the unworn shank—not the fluted body, which tapers slightly toward the rear for clearance—to match exact fractional, numbered, lettered, or metric drill charts.</li>
+</ol>
+
+<blockquote>
+<p><strong>Identify any tool with ToolScan.</strong> Pulled a jar of unmarked drill bits, an odd stepped cone cutter, or a slotted rotary hammer bit out of a garage cleanout? Snap a quick photo with ToolScan to identify the exact bit type, material class, and recommended use in seconds.</p>
+<p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en">Get it on Google Play</a></strong></p>
+</blockquote>
+
+<h2>Speed, Feed, and Safety Rules</h2>
+
+<ul>
+<li><strong>Harder materials and larger diameters demand slower RPM.</strong> Spinning a 1/2-inch HSS bit at 2,500 RPM in steel immediately burns the outer corners (where surface feet per minute is highest). Drop into the <strong>300–600 RPM</strong> range for 1/2-inch mild steel and use cutting oil.</li>
+<li><strong>Maintain steady feed pressure on stainless steel.</strong> Letting an M35 cobalt bit rub lightly without cutting generates friction heat that work-hardens austenitic stainless steel into an almost impenetrable skin.</li>
+<li><strong>Never hold small metal parts by hand.</strong> When a twist bit breaks through the bottom of sheet steel, the flutes grab like a screw thread and spin the plate into a razor blade. Clamp workpieces in a drill press vise or locking pliers.</li>
+<li><strong>Wear ANSI Z87.1 eye protection</strong> and tie back loose sleeves or hair around spinning chucks—never wear cloth gloves near a drill press spindle.</li>
+</ul>
+
+<h2>Care, Storage, and Sharpening</h2>
+
+<ul>
+<li><strong>Keep bits separated in an indexed rack.</strong> Letting M35 or carbide bits rattle together in a drawer chips their razor-sharp margins.</li>
+<li><strong>Sharpen only HSS and carbon twist bits at home.</strong> Use a drill bit sharpener or bench grinder to restore <strong>118° or 135°</strong> angles, dipping in water only for HCS/carbon bits—never quench hot HSS or cobalt bits abruptly in cold water, as thermal shock causes microscopic edge cracks.</li>
+<li><strong>Protect brazed carbide tips from impact.</strong> Concrete bits endure axial hammering, but dropping a solid-carbide bit onto a shop floor can snap it cleanly in half.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is the difference between 118-degree and 135-degree drill bits?</h3>
+
+<p>A 118-degree bit has a steeper tip for wood, plastic, and mild steel, and usually requires a center punch to keep from wandering. A 135-degree split-point bit has a flatter, self-centering tip that bites immediately into stainless steel and curved surfaces without walking.</p>
+
+<h3>Are titanium drill bits better than cobalt drill bits?</h3>
+
+<p>For hard metals like stainless steel, no. "Titanium" bits are usually standard M2 HSS coated with a thin gold layer of Titanium Nitride (TiN) that wears off when resharpened. M35 (5% cobalt) and M42 (8% cobalt) bits are hardened throughout the entire alloy to HRC 65–69 and keep their heat resistance after sharpening.</p>
+
+<h3>How can I tell SDS-Plus from SDS-Max drill bits?</h3>
+
+<p>Measure the grooved shank diameter and count the slots. SDS-Plus bits have a 10 mm shank with four grooves (two open, two closed), while heavy-duty SDS-Max bits have an 18 mm shank with five grooves (three open, two closed).</p>
+
+<h3>Why does my drill bit grab and jam in brass or acrylic?</h3>
+
+<p>Standard twist bits have a ~30-degree helix angle with positive rake that pulls aggressively into soft brass and brittle acrylic. Use a slow-spiral (12°–16°) bit or dub the cutting lip flat at a zero-degree rake angle to prevent grabbing.</p>
+
+<h3>Can I use a brad-point bit on metal?</h3>
+
+<p>No. Brad-point bits are made for wood and have thin outer scoring spurs designed to slice wood fibers. Touching steel will snap the outer spurs and ruin the bit immediately.</p>
+
+<p>Once you learn to read tip geometry, flute pitch, shank grooves, and steel color, even the messiest jar of unmarked drill bits sorts itself in minutes.</p>
     `
     }
 ];
