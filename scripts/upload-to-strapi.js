@@ -357,6 +357,14 @@ async function run() {
       author: 'Isuru',
       keywords: ['drill bit types', 'how to identify drill bits', '118 vs 135 degree drill bit', 'forstner vs brad point bit', 'HSS vs cobalt drill bits', 'SDS plus vs SDS max', 'ToolScan app'],
       relatedPostIds: ['16', '20', '23', '26']
+    },
+    'hand-saw-teeth-tpi-rip-crosscut-guide': {
+      slug: 'hand-saw-teeth-tpi-rip-crosscut-guide',
+      excerpt: 'Identify any hand saw by TPI, tooth geometry, rake and fleam angles, and kerf. Compare rip vs. crosscut teeth, Western vs. Japanese saws, and hardpoint vs. high-carbon plates with HRC hardness and ANSI/DIN specs.',
+      date: '2026-12-07',
+      author: 'Isuru',
+      keywords: ['hand saw TPI','rip vs crosscut saw','saw teeth identification','how to identify a hand saw','teeth per inch saw guide','hardpoint vs filed saw teeth','ToolScan app'],
+      relatedPostIds: ['14', '17', '20', '26', '27']
     }
   };
 

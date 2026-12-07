@@ -1090,7 +1090,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 06, 2026',
         author: 'Isuru',
         keywords: ['woodworking tools for beginners', 'essential carpentry tools', 'hand plane setup', 'Ryoba saw', 'ToolScan app'],
-        relatedPostIds: ['5', '1', '3', '26'],
+        relatedPostIds: ['5', '1', '3', '26', '28'],
         content: `
       <p>Step into any modern woodworking store or scroll through social media makers, and it is easy to believe you need thousands of dollars in stationary cast-iron machinery—a cabinet table saw, an 8-inch jointer, a 15-inch planer, and a dust collection cyclone system—just to build a simple wooden side table or picture frame.</p>
 
@@ -1326,7 +1326,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 06, 2026',
         author: 'Isuru',
         keywords: ['japanese pull saw vs western saw', 'ryoba saw guide', 'dozuki saw', 'hand saw comparison', 'ToolScan app'],
-        relatedPostIds: ['14', '1', '5'],
+        relatedPostIds: ['14', '1', '5', '28'],
         content: `
       <p>Woodworkers have debated hand tools for centuries, but few debates spark more passion than the choice between traditional <strong>Western push saws</strong> and <strong>Japanese pull saws (Nokogiri)</strong>.</p>
 
@@ -1519,7 +1519,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 15, 2026',
         author: 'Isuru',
         keywords: ['precision measuring tools', 'caliper vs micrometer', 'machinist tools guide', 'dial indicator', 'ToolScan app'],
-        relatedPostIds: ['5', '1', '11', '21', '22', '23', '24', '25', '26', '27'],
+        relatedPostIds: ['5', '1', '11', '21', '22', '23', '24', '25', '26', '27', '28'],
         content: `
       <p>In general carpentry and home repair, a 1/16-inch (1.5mm) discrepancy can often be hidden with wood putty or a gentle tap of a mallet. But in precision machining, engine rebuilding, gunsmithing, and aerospace manufacturing, a discrepancy of 0.001 inches (one-thousandth of an inch, or 25 microns)—less than half the thickness of a human hair—is the difference between an engine running smoothly for 200,000 miles or seizing completely on the test stand.</p>
 
@@ -2516,7 +2516,7 @@ export const blogPosts: BlogPost[] = [
         date: 'December 4, 2026',
         author: 'Isuru',
         keywords: ['file types', 'bastard vs second cut file', 'rasp vs file', 'single cut vs double cut file', 'how to identify files', 'needle files', 'ToolScan app'],
-        relatedPostIds: ['10', '14', '20', '23', '27'],
+        relatedPostIds: ['10', '14', '20', '23', '27', '28'],
         content: `
 <p><strong>Files and rasps</strong> are hardened steel hand tools with rows of parallel teeth, used to remove small amounts of material from metal, wood, and plastic by abrasion. A file's identity comes from four features: its length, its shape (flat, half-round, round, square, triangle), its cut (bastard, second-cut, smooth), and its tooth pattern (single-cut, double-cut, curved, or rasp). Most quality files are made from high-carbon steel hardened to about HRC 62 to 67.</p>
 
@@ -2704,7 +2704,7 @@ export const blogPosts: BlogPost[] = [
         date: 'December 4, 2026',
         author: 'Isuru',
         keywords: ['drill bit types', 'how to identify drill bits', '118 vs 135 degree drill bit', 'forstner vs brad point bit', 'HSS vs cobalt drill bits', 'SDS plus vs SDS max', 'ToolScan app'],
-        relatedPostIds: ['16', '20', '23', '26'],
+        relatedPostIds: ['16', '20', '23', '26', '28'],
         content: `
 <p><strong>Drill bits and hole cutters</strong> are rotary cutting tools designed to bore cylindrical holes into metal, wood, masonry, plastic, and composite materials. Every bit is identified by four physical features: its <strong>tip geometry</strong> (split-point, brad-point, flat-bottom, stepped, or carbide wedge), its <strong>flute helix angle</strong>, its <strong>shank profile</strong> (round, hex, reduced, or SDS), and its <strong>steel alloy or coating</strong>—ranging from M2 high-speed steel (HRC 62–65) to brazed tungsten carbide.</p>
 
@@ -2903,6 +2903,171 @@ export const blogPosts: BlogPost[] = [
 <p>No. Brad-point bits are made for wood and have thin outer scoring spurs designed to slice wood fibers. Touching steel will snap the outer spurs and ruin the bit immediately.</p>
 
 <p>Once you learn to read tip geometry, flute pitch, shank grooves, and steel color, even the messiest jar of unmarked drill bits sorts itself in minutes.</p>
+    `
+    },
+    {
+        id: '28',
+        slug: 'hand-saw-teeth-tpi-rip-crosscut-guide',
+        title: 'Hand Saw Teeth Explained: TPI, Rip vs. Crosscut Filing, and How to Identify Any Saw',
+        excerpt: 'Identify any hand saw by TPI, tooth geometry, rake and fleam angles, and kerf. Compare rip vs. crosscut teeth, Western vs. Japanese saws, and hardpoint vs. high-carbon plates with HRC hardness and ANSI/DIN specs.',
+        date: 'December 7, 2026',
+        author: 'Isuru',
+        keywords: ['hand saw TPI','rip vs crosscut saw','saw teeth identification','how to identify a hand saw','teeth per inch saw guide','hardpoint vs filed saw teeth','ToolScan app'],
+        relatedPostIds: ['14', '17', '20', '26', '27'],
+        content: `
+<p><strong>A hand saw's teeth determine what it cuts best.</strong> Every saw is identified by three numbers and one shape: its <strong>TPI</strong> (teeth per inch, or the related PPI, points per inch), its <strong>tooth geometry</strong> (rip, crosscut, or hybrid), its <strong>rake and fleam angles</strong>, and its <strong>kerf</strong> (the width of the slot it cuts, usually 0.5 mm to 1.5 mm). Rip teeth are filed like tiny chisels (0° fleam, 0°–8° rake) to shear along the grain. Crosscut teeth are filed like knife points (15°–25° fleam) to slice across the grain. Coarse saws at 3–7 TPI cut fast; fine saws at 12–32 TPI cut smooth.</p>
+
+<figure>
+<img src="/assets/blog/unusual-tools-illustration.jpg" alt="Hand-drawn technical illustration of workshop hand tools and cutting edge geometries used for identification" />
+<figcaption>Figure 1: Two saws can share the same blade length and handle shape, yet differ completely in tooth geometry, TPI, and kerf, which decides whether they rip, crosscut, or trim joinery.</figcaption>
+</figure>
+
+<h2>Why Mystery Saws Are So Confusing</h2>
+
+<p>Open any estate-sale toolbox and you will find handsaws with worn etchings, missing medallions, and rusted plates. Without the maker's stamp, a 26-inch panel saw looks much like a 26-inch rip saw. Cut the wrong way, though, and the difference is obvious. A rip saw pushed across the grain tears and chatters. A crosscut saw pushed along the grain clogs and drags.</p>
+
+<p>The good news is that everything you need is written in the teeth. Count them, read their shape, and measure the plate, and you can identify almost any saw in under a minute.</p>
+
+<h2>Step 1: Understand TPI and PPI</h2>
+
+<p><strong>TPI</strong> counts the tooth gullets (valleys) in one inch of blade. <strong>PPI</strong> counts the tooth *points* in an inch. Because you always count one more point than gullets, a saw stamped "8 PPI" is about 7 TPI. Many Western saws use PPI, while many Japanese saws list TPI or a pitch in millimeters.</p>
+
+<p>How to measure: lay a ruler along the tooth line, put the zero on a tooth tip, and count the tips that fall within the first inch (including the one at zero). That is your PPI.</p>
+
+<p>General rules:</p>
+
+<ul>
+<li><strong>Low TPI (3–7):</strong> Big gullets clear sawdust quickly. Fast, aggressive, rougher surface. Best for green wood, framing, and ripping thick stock.</li>
+<li><strong>Mid TPI (8–12):</strong> The all-purpose range for general carpentry and crosscutting boards.</li>
+<li><strong>High TPI (13–32):</strong> Small teeth take tiny bites. Slow, smooth, accurate. Best for dovetails, tenons, trim, and thin hardwood.</li>
+</ul>
+
+<p>A useful rule of thumb: at least <strong>three teeth</strong> should be in contact with the workpiece at all times. If the stock is thin, you need a higher TPI.</p>
+
+<h2>Step 2: Read the Tooth Geometry</h2>
+
+<h3>Rip Teeth</h3>
+
+<p>Rip teeth are filed straight across (<strong>0° fleam</strong>) so each tooth acts like a small chisel. Rake (the forward lean of the tooth face) is typically <strong>0° to 8°</strong>, and traditional rip saws are often sharpened at around 8°. Each tooth pares away a tiny shaving as the saw travels along the grain. Rip saws are usually <strong>4–7 TPI</strong> on a 26-inch blade.</p>
+
+<h3>Crosscut Teeth</h3>
+
+<p>Crosscut teeth are filed at an angle (<strong>fleam</strong>), commonly <strong>15° to 25°</strong>, with alternating teeth bevelled left and right. The pointed edges act like a row of tiny knives that sever fibers across the grain before the gullet lifts out the waste. Rake is usually <strong>10°–15°</strong>. Traditional crosscut saws are typically <strong>8–12 TPI</strong>.</p>
+
+<h3>Hybrid and Modern Teeth</h3>
+
+<ul>
+<li><strong>Hardpoint (impulse-hardened) teeth:</strong> Used on most hardware-store saws, with teeth induction-hardened to about <strong>HRC 50–60</strong>. They stay sharp roughly five times longer than conventional teeth but <strong>cannot be re-filed</strong> and are usually recognized by dark, blued tips.</li>
+<li><strong>Japanese triple-bevel (impulse) teeth:</strong> Three bevels per tooth for a clean, fast cut on the pull stroke.</li>
+<li><strong>Universal or "all-purpose" teeth:</strong> Filed with a moderate fleam and rake to cut both ways acceptably.</li>
+</ul>
+
+<h2>Step 3: Check the Kerf, Set, and Plate</h2>
+
+<p><strong>Set</strong> is the amount each tooth is bent outward, alternating left and right, so the blade does not bind. Typical set is about <strong>0.1 mm to 0.3 mm per side</strong>. <strong>Kerf</strong> equals plate thickness plus set. A Western handsaw plate is commonly <strong>0.8–1.0 mm</strong> thick giving a kerf of about 1.0–1.4 mm. A Japanese ryoba or dozuki plate may be only <strong>0.3–0.5 mm</strong>, giving a kerf of <strong>0.5–0.8 mm</strong>. A thinner kerf means less effort and less wasted wood, but also a less forgiving blade that kinks easily.</p>
+
+<p>Back saws (tenon saws, dovetail saws, carcass saws) add a <strong>folded brass or steel spine</strong> along the top edge for stiffness. A spine means a joinery saw, almost always crosscut or hybrid filed with fine teeth.</p>
+
+<h2>Hand Saw Identification Table</h2>
+
+<table>
+<thead>
+<tr><th>Saw Type</th><th>Typical Length</th><th>TPI / PPI</th><th>Tooth Geometry</th><th>Kerf</th><th>Best Use</th></tr>
+</thead>
+<tbody>
+<tr><td>Western Rip Saw</td><td>26 in (660 mm)</td><td>4–6 TPI</td><td>0° fleam, ~8° rake</td><td>1.2–1.5 mm</td><td>Cutting along the grain in thick boards</td></tr>
+<tr><td>Western Crosscut Saw</td><td>26 in (660 mm)</td><td>7–10 TPI</td><td>15°–25° fleam</td><td>1.0–1.4 mm</td><td>Cutting boards to length</td></tr>
+<tr><td>Panel Saw</td><td>20–22 in</td><td>10–12 TPI</td><td>Fine crosscut</td><td>0.9–1.1 mm</td><td>Furniture-grade crosscuts and plywood</td></tr>
+<tr><td>Tenon / Back Saw</td><td>12–16 in</td><td>12–14 TPI</td><td>Rip or crosscut</td><td>0.8–1.0 mm</td><td>Tenons and large joinery</td></tr>
+<tr><td>Dovetail Saw</td><td>8–10 in</td><td>15–20 TPI</td><td>Rip-filed</td><td>0.3–0.5 mm</td><td>Dovetails and fine joints</td></tr>
+<tr><td>Japanese Ryoba</td><td>9–11 in blade</td><td>7–17 TPI</td><td>Rip one edge, crosscut the other</td><td>0.5–0.8 mm</td><td>General pull-stroke cutting</td></tr>
+<tr><td>Japanese Dozuki</td><td>8–10 in</td><td>20–32 TPI</td><td>Fine crosscut/hybrid, spined</td><td>0.3–0.5 mm</td><td>Precision joinery</td></tr>
+<tr><td>Coping Saw</td><td>6.5 in blade</td><td>15–20 TPI</td><td>Replaceable pin-end blade</td><td>0.4–0.6 mm</td><td>Curves and scrolls</td></tr>
+<tr><td>Hacksaw</td><td>10–12 in blade</td><td>14–32 TPI</td><td>Bi-metal or HSS, wavy set</td><td>0.6–0.9 mm</td><td>Metal, conduit, and pipe</td></tr>
+</tbody>
+</table>
+
+<h2>Metallurgy: What the Saw Plate Is Made Of</h2>
+
+<ul>
+<li><strong>High-carbon steel (1070–1095):</strong> Traditional handsaw plates, tempered to roughly <strong>HRC 42–50</strong> at the plate and harder at the teeth. These files and sharpen easily.</li>
+<li><strong>Impulse-hardened teeth:</strong> Hardened to about <strong>HRC 55–60</strong>, giving long life but no resharpening.</li>
+<li><strong>Bi-metal hacksaw blades:</strong> An M42 cobalt high-speed steel edge (about <strong>HRC 66–68</strong>) welded to a flexible alloy spring-steel back. Dependable for cutting steel, stainless steel, and conduit.</li>
+<li><strong>Cr-V and carbon-steel frames:</strong> Hacksaw and coping saw frames typically use chrome-vanadium or carbon steel for rigidity under blade tension, roughly <strong>180–300 N</strong>.</li>
+</ul>
+
+<p>Hacksaw blade pitch follows a simple rule too: <strong>14–18 TPI</strong> for general steel, <strong>24 TPI</strong> for thin tubing and angle iron, and <strong>32 TPI</strong> for sheet metal and thin-wall tube.</p>
+
+<h2>Standards Worth Knowing</h2>
+
+<p>There is no single universal standard for handsaw tooth geometry, but a few references help when comparing products:</p>
+
+<ul>
+<li><strong>ANSI B94.52</strong> and <strong>DIN 7090</strong> cover hacksaw blade dimensions, with common lengths of 10 or 12 inches and pin-to-pin spacing.</li>
+<li><strong>ISO 5240</strong> and related standards describe hand saw terminology and measurement conventions in many markets.</li>
+<li><strong>ANSI Z87.1</strong> applies to eye protection when sawing, filing, or hammering teeth.</li>
+</ul>
+
+<h2>How to Identify a Mystery Saw in Five Steps</h2>
+
+<ol>
+<li><strong>Count the points per inch.</strong> Under 8 PPI is probably rip or a coarse general saw. 8–12 is crosscut or panel. Over 13 is joinery or Japanese.</li>
+<li><strong>Look at the tooth edge under light.</strong> Straight, flat-filed tooth faces mean rip. Angled bevels with alternating pointed tips mean crosscut.</li>
+<li><strong>Check for a spine.</strong> A folded spine marks a back saw for joinery.</li>
+<li><strong>Feel the plate thickness.</strong> A thin plate (under 0.5 mm) that flexes easily is Japanese pull-stroke. A taper-ground plate that is thicker at the teeth than at the back is a quality vintage saw.</li>
+<li><strong>Inspect the handle and medallion.</strong> Closed pistol-grip handles with saw screws or nuts hint at maker and era. Brass or nickel-plated saw nuts with etched logos are the easiest way to date a vintage saw.</li>
+</ol>
+
+<blockquote>
+<p><strong>Identify any tool with ToolScan.</strong> Found a rusty handsaw with no markings in a garage or at an estate sale? Snap a photo with ToolScan and our AI will tell you the saw type, tooth pattern, and recommended uses in seconds.</p>
+<p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en">Get it on Google Play</a></strong></p>
+</blockquote>
+
+<h2>Choosing the Right Saw for the Job</h2>
+
+<ul>
+<li><strong>Breaking down rough lumber:</strong> A 5–7 TPI rip or coarse universal saw, or a 7 TPI Japanese ryoba rip edge.</li>
+<li><strong>Cutting boards to length:</strong> An 8–10 TPI crosscut panel saw.</li>
+<li><strong>Cutting plywood or sheet goods:</strong> 10–12 TPI with fine crosscut teeth to reduce tear-out, taped along the cut line.</li>
+<li><strong>Cutting tenons and shoulders:</strong> A 12–14 TPI back saw.</li>
+<li><strong>Cutting dovetails:</strong> A 15–20 TPI dovetail saw or 20+ TPI dozuki.</li>
+<li><strong>Cutting steel pipe or bolts:</strong> A hacksaw with a 18–24 TPI bi-metal blade, with at least three teeth in contact.</li>
+<li><strong>Cutting curves:</strong> A coping saw with the teeth pointing back toward the handle.</li>
+</ul>
+
+<h2>Care, Sharpening, and Safety</h2>
+
+<ul>
+<li><strong>Keep it dry.</strong> Rust pits near the teeth ruin sharp edges. Wipe the plate with a light film of camellia oil or paste wax after use.</li>
+<li><strong>Sharpen the right way.</strong> Use a triangular saw file sized to the TPI, for example a <strong>6-inch slim taper file for 8–10 TPI</strong> and a <strong>5-inch extra-slim for 12–15 TPI</strong>. Rip teeth are filed straight across, crosscut teeth at the fleam angle.</li>
+<li><strong>Do not re-file hardpoint teeth.</strong> They are too hard for ordinary files. Replace the saw or blade when dull.</li>
+<li><strong>Let the saw do the work.</strong> Force bends thin plates and causes kinks.</li>
+<li><strong>Clamp the workpiece and keep your off-hand clear of the cut line.</strong> Wear ANSI Z87.1 eye protection when cutting metal or filing.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What does TPI mean on a hand saw?</h3>
+
+<p>TPI stands for teeth per inch. It counts the tooth gullets in one inch of blade. Lower numbers (3–7) cut fast and rough, while higher numbers (12–32) cut slowly but smoothly. Some makers list PPI (points per inch), which is TPI plus one.</p>
+
+<h3>What is the difference between a rip saw and a crosscut saw?</h3>
+
+<p>A rip saw has chisel-like teeth filed straight across (0° fleam) to cut along the grain. A crosscut saw has knife-like teeth filed at 15°–25° fleam to sever wood fibers across the grain. Rip saws usually have 4–6 TPI, crosscut saws 7–12 TPI.</p>
+
+<h3>How many TPI is best for cutting plywood?</h3>
+
+<p>Choose 10–12 TPI or higher with fine crosscut teeth. A finer pitch reduces splintering on veneer faces. Ensure at least three teeth are engaged in the thickness of the sheet.</p>
+
+<h3>Why do Japanese saws cut on the pull stroke?</h3>
+
+<p>Pulling puts the plate under tension, which lets makers use a much thinner plate (0.3–0.5 mm) with a narrower kerf of 0.5–0.8 mm. That removes less wood and requires less effort, though the thin plate cannot be pushed without buckling.</p>
+
+<h3>Can I sharpen a hardware-store saw?</h3>
+
+<p>Only if it has conventional teeth. Hardpoint (impulse-hardened) teeth, which often show blued or dark tips, are too hard to file and are designed to be replaced rather than sharpened.</p>
+
+<p>Once you know how to count TPI and read tooth geometry, any unmarked saw in your garage will tell you exactly what it was built to cut.</p>
     `
     }
 ];
