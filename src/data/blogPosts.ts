@@ -679,7 +679,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 06, 2026',
         author: 'Isuru',
         keywords: ['types of pliers', 'plier identification guide', 'pliers guide', 'hand tool identification', 'ToolScan app'],
-        relatedPostIds: ['3', '6', '11', '21', '23', '24', '25', '26'],
+        relatedPostIds: ['3', '6', '11', '21', '23', '24', '25', '26', '29'],
         content: `
       <p>Open almost any toolbox in the world, and you will find at least one pair of pliers. But take a closer look at a professional mechanic's rolling cart, an electrician's pouch, or a jeweler's bench, and you will realize that "pliers" is not just one tool—it is an entire family of specialized hand tools, each meticulously engineered to grip, cut, twist, bend, or crimp materials under precise mechanical leverage.</p>
 
@@ -799,7 +799,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 06, 2026',
         author: 'Isuru',
         keywords: ['types of wrenches guide', 'wrench sizes and types', 'socket sizes', 'Torx wrenches', 'ToolScan app'],
-        relatedPostIds: ['7', '3', '10', '21', '22'],
+        relatedPostIds: ['7', '3', '10', '21', '22', '29'],
         content: `
       <p>Few sounds in the workshop are more sickening than the dull metallic <em>snap</em> of a rounded bolt head. It usually happens when you are rushed, working in a tight spot, and using the wrong wrench—or the wrong size—on a stubborn fastener.</p>
 
@@ -1519,7 +1519,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 15, 2026',
         author: 'Isuru',
         keywords: ['precision measuring tools', 'caliper vs micrometer', 'machinist tools guide', 'dial indicator', 'ToolScan app'],
-        relatedPostIds: ['5', '1', '11', '21', '22', '23', '24', '25', '26', '27', '28'],
+        relatedPostIds: ['5', '1', '11', '21', '22', '23', '24', '25', '26', '27', '28', '29'],
         content: `
       <p>In general carpentry and home repair, a 1/16-inch (1.5mm) discrepancy can often be hidden with wood putty or a gentle tap of a mallet. But in precision machining, engine rebuilding, gunsmithing, and aerospace manufacturing, a discrepancy of 0.001 inches (one-thousandth of an inch, or 25 microns)—less than half the thickness of a human hair—is the difference between an engine running smoothly for 200,000 miles or seizing completely on the test stand.</p>
 
@@ -1780,7 +1780,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 19, 2026',
         author: 'Isuru',
         keywords: ['torque wrench types','click vs digital torque wrench','torque wrench calibration','ISO 6789','how to use a torque wrench','ToolScan app'],
-        relatedPostIds: ['11', '20', '21', '23'],
+        relatedPostIds: ['11', '20', '21', '23', '29'],
         content: `
 <p>A <strong>torque wrench</strong> is a calibrated hand tool that tightens a nut or bolt to a specific, measurable torque, usually expressed in newton-metres (N·m) or foot-pounds (ft·lb). The four main types are click (micrometer), digital (electronic), split-beam, and dial. Each one tells you when the target torque is reached in a different way: an audible click, a beep, a flexing pointer, or a needle on a gauge. Accuracy is typically ±4% for click wrenches and ±1% to ±2% for digital models, as defined by ISO 6789.</p>
 
@@ -1943,7 +1943,7 @@ export const blogPosts: BlogPost[] = [
         date: 'November 22, 2026',
         author: 'Isuru',
         keywords: ['sheet metal hand tools','aviation snips color code','cleco pliers','hand seamer uses','aviation snips vs tin snips','ToolScan app'],
-        relatedPostIds: ['10', '20', '22', '24', '25', '26', '27'],
+        relatedPostIds: ['10', '20', '22', '24', '25', '26', '27', '29'],
         content: `
 <p><strong>Sheet metal and aviation hand tools</strong> are specialized cutting, bending, and fastening tools designed for thin metal, typically 0.5 mm to 2 mm thick. The three most commonly confused are Cleco pliers (which temporarily clamp sheet metal for riveting), hand seamers (wide-jaw pliers that bend and flatten sheet edges), and aviation snips (compound-leverage shears color-coded for left, right, or straight cuts). Identifying them correctly prevents ruined panels, crushed fingers, and damaged blades.</p>
 
@@ -2704,7 +2704,7 @@ export const blogPosts: BlogPost[] = [
         date: 'December 4, 2026',
         author: 'Isuru',
         keywords: ['drill bit types', 'how to identify drill bits', '118 vs 135 degree drill bit', 'forstner vs brad point bit', 'HSS vs cobalt drill bits', 'SDS plus vs SDS max', 'ToolScan app'],
-        relatedPostIds: ['16', '20', '23', '26', '28'],
+        relatedPostIds: ['16', '20', '23', '26', '28', '29'],
         content: `
 <p><strong>Drill bits and hole cutters</strong> are rotary cutting tools designed to bore cylindrical holes into metal, wood, masonry, plastic, and composite materials. Every bit is identified by four physical features: its <strong>tip geometry</strong> (split-point, brad-point, flat-bottom, stepped, or carbide wedge), its <strong>flute helix angle</strong>, its <strong>shank profile</strong> (round, hex, reduced, or SDS), and its <strong>steel alloy or coating</strong>—ranging from M2 high-speed steel (HRC 62–65) to brazed tungsten carbide.</p>
 
@@ -3068,6 +3068,194 @@ export const blogPosts: BlogPost[] = [
 <p>Only if it has conventional teeth. Hardpoint (impulse-hardened) teeth, which often show blued or dark tips, are too hard to file and are designed to be replaced rather than sharpened.</p>
 
 <p>Once you know how to count TPI and read tooth geometry, any unmarked saw in your garage will tell you exactly what it was built to cut.</p>
+    `
+    },
+    {
+        id: '29',
+        slug: 'hammer-types-claw-ball-peen-dead-blow-identification-guide',
+        title: 'Hammer Types Explained: Claw, Ball-Peen, Cross-Peen, Dead Blow, and Sledge Hammers Identified',
+        excerpt: 'Identify any hammer by face, peen, head weight, and handle. Compare claw, ball-peen, cross-peen, dead blow, and sledge hammers with HRC hardness, weights, and ASME/DIN standards.',
+        date: 'December 17, 2026',
+        author: 'Isuru',
+        keywords: ['types of hammers','claw vs ball-peen hammer','dead blow hammer uses','how to identify a hammer','hammer head weight guide','sledgehammer vs club hammer','ToolScan app'],
+        relatedPostIds: ['10', '11', '20', '22', '23', '27'],
+        content: `
+<p><strong>A hammer is a striking tool that transfers kinetic energy from your arm through a hardened steel (or composite) head to a nail, punch, chisel, or workpiece.</strong> You identify any hammer by four features: the <strong>face</strong> (flat, crowned, or soft), the <strong>peen or back end</strong> (claw, ball, cross, straight, or none), the <strong>head weight</strong> (typically 4 oz to 20 lb), and the <strong>handle material</strong> (hickory, fiberglass, or steel). Claw hammers drive and pull nails, ball-peen hammers shape and rivet metal, dead blow hammers strike without rebounding, and sledgehammers deliver heavy force for demolition and stakes.</p>
+
+<figure>
+  <img src="/assets/blog/mystery-tools-illustration.jpg" alt="Hand-drawn technical illustration of vintage workshop tools for identification, including striking tools" />
+  <figcaption>Figure 1: Mystery hammers look similar at a glance, but face shape, peen style, and head weight reveal whether a hammer is meant for nails, metal, or masonry.</figcaption>
+</figure>
+
+<h2>Why Hammer Identification Matters</h2>
+
+<p>Hammers look simple, yet using the wrong one is a leading cause of tool injuries. A hardened claw hammer struck against a hardened steel chisel can chip and throw fragments at high speed. A soft-faced mallet used on a masonry nail simply bounces. Estate-sale and garage-find hammers often have worn markings, so you need to read the physical clues: the face, the peen, the weight, and the handle.</p>
+
+<h2>The Anatomy of a Hammer</h2>
+
+<p>Before comparing types, learn the parts:</p>
+
+<ul>
+<li><strong>Face:</strong> The striking surface. Standard faces are flat with a slightly crowned (domed) profile, so off-center blows do not leave "half-moon" dents. Waffle (milled) faces grip nail heads on framing hammers.</li>
+<li><strong>Neck:</strong> The section between face and eye. It is usually left slightly softer than the face for toughness.</li>
+<li><strong>Peen (pein):</strong> The back end of the head. Its shape defines the hammer's trade.</li>
+<li><strong>Eye:</strong> The tapered hole where the handle is wedged. A properly fitted wooden handle is secured with a wooden wedge and often a steel cross wedge.</li>
+<li><strong>Handle (haft or helve):</strong> Hickory, fiberglass, graphite composite, or forged steel with a rubber grip.</li>
+</ul>
+
+<h2>Claw Hammers: Curved vs. Straight (Rip) Claws</h2>
+
+<p>The <strong>claw hammer</strong> is the most common household hammer. Its forked claw removes nails; the face drives them.</p>
+
+<ul>
+<li><strong>Curved claw (finish/general hammer):</strong> Provides leverage to extract nails. Typical head weight is <strong>16 oz (450 g)</strong>, with 13 oz and 20 oz also common.</li>
+<li><strong>Straight or rip claw (framing hammer):</strong> Nearly straight claw for prying boards apart, splitting studs, and demolition. Framing hammers weigh <strong>20–28 oz</strong> with a <strong>milled (waffle) face</strong> and a 16–18 inch handle.</li>
+</ul>
+
+<p>Head steel is usually <strong>drop-forged medium-carbon steel (about 1045–1060)</strong>, heat-treated so the face and claw sit around <strong>HRC 50–56</strong>. Hardness in this range is a deliberate trade-off: harder faces chip, softer faces mushroom.</p>
+
+<h2>Ball-Peen (Engineer's) Hammers</h2>
+
+<p>The <strong>ball-peen hammer</strong> has a flat face on one end and a rounded <strong>ball</strong> on the other. Machinists and metalworkers use it for:</p>
+
+<ul>
+<li>Shaping and <strong>peening</strong> (work-hardening) sheet metal and rivet heads</li>
+<li>Striking punches and cold chisels (the face is a little larger than the tool head)</li>
+<li>Setting rivets and rounding over edges</li>
+</ul>
+
+<p>Typical weights are <strong>4 oz, 8 oz, 12 oz, 16 oz, and 32 oz</strong>. The German <strong>DIN 1041</strong> standard describes the locksmith's (engineer's) hammer, which is the same family. A <strong>Cross-peen</strong> or <strong>straight-peen</strong> hammer replaces the ball with a wedge, aligned across (cross) or along (straight) the handle, for stretching metal, driving into corners, and starting small nails or tacks.</p>
+
+<h2>Soft-Faced and Dead Blow Hammers</h2>
+
+<p>Not every strike should dent the workpiece.</p>
+
+<ul>
+<li><strong>Rubber and rawhide mallets:</strong> Used for assembling furniture, tapping tiles, and straightening sheet metal. Rubber hardness is specified as <strong>Shore A durometer</strong>, often 60–90.</li>
+<li><strong>Dead blow hammers:</strong> A hollow head is partially filled with <strong>steel shot or sand</strong>. On impact the shot continues to move forward and then settles, absorbing recoil. The result is more energy delivered and almost no bounce. Weights typically run <strong>1 lb to 10 lb</strong>. Often found in automotive and machine shops.</li>
+<li><strong>Brass and copper hammers:</strong> Non-ferrous heads that will not spark or mar steel. Used around fuel and gas lines and when seating bearings.</li>
+<li><strong>Nylon/urethane tips:</strong> Replaceable tips on soft-face hammers wear out and should be replaced rather than used worn through to the steel.</li>
+</ul>
+
+<h2>Sledgehammers, Mauls, and Club Hammers</h2>
+
+<p>Heavy hammers differ mainly by head weight and handle length:</p>
+
+<ul>
+<li><strong>Club (drilling) hammer:</strong> 2–4 lb, short 10–12 inch handle, used with masonry chisels and star drills.</li>
+<li><strong>Mini sledge:</strong> 3–4 lb, 10–14 inch handle.</li>
+<li><strong>Sledgehammer:</strong> 6–20 lb, with a 30–36 inch handle for demolition, driving stakes, and breaking concrete.</li>
+<li><strong>Splitting maul:</strong> A 6–8 lb hybrid with an axe-style wedge for firewood.</li>
+</ul>
+
+<p>Sledge heads are commonly <strong>forged 1045 or 1060 carbon steel</strong> with a face hardness near <strong>HRC 45–55</strong>, softer than chisels so they do not shatter when struck.</p>
+
+<h2>Specialty Hammers You May Find in a Mystery Toolbox</h2>
+
+<ul>
+<li><strong>Brick (mason's) hammer:</strong> Flat face and a chisel blade to trim bricks.</li>
+<li><strong>Drywall (hatchet) hammer:</strong> Crowned face with a serrated hatchet blade for scoring boards.</li>
+<li><strong>Upholstery/tack hammer:</strong> Tiny magnetic head for tacks.</li>
+<li><strong>Geologist's (rock pick) hammer:</strong> Square face on one side and a pick or chisel tip on the other.</li>
+<li><strong>Warrington (cross-peen pin) hammer:</strong> Narrow cross-peen with a lighter head for cabinetmaking and pin driving.</li>
+<li><strong>Blacksmith's hammers (cross-peen, rounding, and sets):</strong> 2–3 lb forged heads.</li>
+</ul>
+
+<h2>Hammer Identification Table</h2>
+
+<table>
+<thead>
+<tr><th>Hammer Type</th><th>Typical Head Weight</th><th>Face Style</th><th>Back End</th><th>Handle Options</th><th>Primary Use</th></tr>
+</thead>
+<tbody>
+<tr><td>Curved-claw hammer</td><td>13–20 oz</td><td>Smooth, crowned</td><td>Curved claw</td><td>Hickory, fiberglass, steel</td><td>Driving and pulling nails</td></tr>
+<tr><td>Framing (rip) hammer</td><td>20–28 oz</td><td>Milled/waffle</td><td>Straight claw</td><td>Hickory, fiberglass, steel</td><td>Framing and demolition</td></tr>
+<tr><td>Ball-peen hammer</td><td>4–32 oz</td><td>Flat, polished</td><td>Ball</td><td>Hickory or fiberglass</td><td>Peening, striking punches</td></tr>
+<tr><td>Cross-peen hammer</td><td>6–32 oz</td><td>Flat</td><td>Wedge across handle</td><td>Hickory</td><td>Shaping metal, small nails</td></tr>
+<tr><td>Dead blow hammer</td><td>1–10 lb</td><td>Urethane or nylon</td><td>Same as face</td><td>Fiberglass, steel</td><td>Assembly, machinery</td></tr>
+<tr><td>Rubber mallet</td><td>12–32 oz</td><td>Rubber (60–90 Shore A)</td><td>Same as face</td><td>Wood or fiberglass</td><td>Furniture, tile</td></tr>
+<tr><td>Club hammer</td><td>2–4 lb</td><td>Flat, hardened</td><td>Flat</td><td>Short hickory or fiberglass</td><td>Masonry chisels</td></tr>
+<tr><td>Sledgehammer</td><td>6–20 lb</td><td>Flat, hardened</td><td>Flat</td><td>Long hickory or fiberglass</td><td>Demolition, stakes</td></tr>
+</tbody>
+</table>
+
+<h2>Handle Materials: Hickory vs. Fiberglass vs. Steel</h2>
+
+<ul>
+<li><strong>Hickory:</strong> Shock-absorbing and repairable, but vulnerable to moisture, dry rot, and overstrikes. Look for straight grain running parallel to the head.</li>
+<li><strong>Fiberglass:</strong> Strong, weather-resistant, and good at damping vibration. Cannot be shaped, but replaceable.</li>
+<li><strong>Forged steel (tubular or solid):</strong> Nearly indestructible, with a rubber grip. Transmits more vibration.</li>
+<li><strong>Graphite/composite:</strong> Lightweight, popular on premium framing hammers.</li>
+</ul>
+
+<h2>Hammer Safety and Standards</h2>
+
+<ul>
+<li>Wear <strong>ANSI/ISEA Z87.1</strong> safety glasses whenever you strike a hardened tool or nail.</li>
+<li>The <strong>ASME B107 series</strong> covers hand tool safety, hardness limits, and impact performance for striking tools in the United States, while <strong>DIN 1041</strong> and related standards cover engineer's hammers in Europe.</li>
+<li><strong>Never strike hardened steel with a hardened hammer face</strong> (hammer-on-hammer, chisel-on-chisel). Use a softer striking tool, or one designed for it.</li>
+<li><strong>Retire mushroomed heads.</strong> If the face edges are spreading or chipping, grind off the mushroom or replace the tool.</li>
+<li><strong>Check handle tightness.</strong> A loose head is a flying projectile. Re-wedge or replace the handle.</li>
+</ul>
+
+<h2>How to Identify an Unknown Hammer in Five Steps</h2>
+
+<ol>
+<li><strong>Look at the back end.</strong> A claw means a nail hammer. A ball or wedge means metalwork. A flat back means a club or sledge.</li>
+<li><strong>Check the face.</strong> A milled face is a framing tool; a polished, slightly domed face is a finishing or machinist's tool.</li>
+<li><strong>Weigh it.</strong> Under 1 lb is finish, tack, or ball-peen; 1.25–1.75 lb is a framing or general hammer; over 2 lb is a club or sledge.</li>
+<li><strong>Read the markings.</strong> Maker logos, forged weight stamps (for example "16 oz" or "2 LB"), and country marks help date the tool.</li>
+<li><strong>Inspect the handle and wedge.</strong> A wedged hickory haft with a cross wedge suggests a professional-grade or vintage tool.</li>
+</ol>
+
+<blockquote>
+<p><strong>Identify any tool with ToolScan.</strong> Found a mystery hammer at a yard sale or in an inherited toolbox? Snap a photo with ToolScan and the app will identify the hammer type, its typical use, and approximate age in seconds.</p>
+<p><strong><a href="https://apps.apple.com/app/apple-store/id6751974282?pt=127969199&amp;ct=toolid-landing&amp;mt=8">Download ToolScan on the App Store</a></strong> | <strong><a href="https://play.google.com/store/apps/details?id=com.circular.tool_identifier_app&amp;hl=en">Get it on Google Play</a></strong></p>
+</blockquote>
+
+<h2>Choosing the Right Hammer for the Job</h2>
+
+<ul>
+<li><strong>Hanging pictures and light repairs:</strong> 13–16 oz curved-claw hammer.</li>
+<li><strong>Framing a wall:</strong> 20–24 oz milled-face rip-claw hammer.</li>
+<li><strong>Metalwork and punches:</strong> 8–16 oz ball-peen hammer.</li>
+<li><strong>Assembling furniture:</strong> Rubber mallet or dead blow hammer.</li>
+<li><strong>Concrete or masonry chisels:</strong> 3 lb club hammer.</li>
+<li><strong>Demolition and staking:</strong> 8–12 lb sledgehammer.</li>
+</ul>
+
+<h2>Care and Maintenance</h2>
+
+<ul>
+<li>Wipe heads with a light coat of oil to prevent rust.</li>
+<li>Sand and treat hickory handles with boiled linseed oil, never paint, which hides cracks.</li>
+<li>Dress minor chipping or mushrooming with a file or grinder, keeping the original face bevel.</li>
+<li>Store hammers hanging or on a rack to protect faces.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is the difference between a claw hammer and a ball-peen hammer?</h3>
+
+<p>A claw hammer has a split claw for pulling nails and is designed for wood. A ball-peen hammer has a rounded ball on one end and is designed for shaping, peening, and striking punches in metalwork.</p>
+
+<h3>What size claw hammer should I buy?</h3>
+
+<p>A 16 oz curved-claw hammer is the best all-around size for household use. Use a 20–24 oz framing hammer for heavy construction.</p>
+
+<h3>What is a dead blow hammer used for?</h3>
+
+<p>A dead blow hammer has a head filled with steel shot that prevents rebound. It delivers more force to the workpiece with less bounce, so it is used for assembling machinery, seating parts, and automotive work without marring surfaces.</p>
+
+<h3>Is it safe to hit a chisel with a claw hammer?</h3>
+
+<p>No. Hardened claw hammers can chip when they strike hardened chisels. Use a mallet for wood chisels and a ball-peen or club hammer for cold chisels and punches.</p>
+
+<h3>How hard is a hammer face?</h3>
+
+<p>Most steel hammer faces are heat-treated to roughly HRC 50–56, which is hard enough to resist deformation and soft enough to avoid chipping.</p>
+
+<p>Once you can read a hammer's face, peen, weight, and handle, any mystery hammer in your garage will quickly reveal what it was built to strike.</p>
     `
     }
 ];

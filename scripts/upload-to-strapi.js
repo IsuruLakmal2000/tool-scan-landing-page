@@ -365,6 +365,14 @@ async function run() {
       author: 'Isuru',
       keywords: ['hand saw TPI','rip vs crosscut saw','saw teeth identification','how to identify a hand saw','teeth per inch saw guide','hardpoint vs filed saw teeth','ToolScan app'],
       relatedPostIds: ['14', '17', '20', '26', '27']
+    },
+    'hammer-types-claw-ball-peen-dead-blow-identification-guide': {
+      slug: 'hammer-types-claw-ball-peen-dead-blow-identification-guide',
+      excerpt: 'Identify any hammer by face, peen, head weight, and handle. Compare claw, ball-peen, cross-peen, dead blow, and sledge hammers with HRC hardness, weights, and ASME/DIN standards.',
+      date: '2026-12-17',
+      author: 'Isuru',
+      keywords: ['types of hammers','claw vs ball-peen hammer','dead blow hammer uses','how to identify a hammer','hammer head weight guide','sledgehammer vs club hammer','ToolScan app'],
+      relatedPostIds: ['10', '11', '20', '22', '23', '27']
     }
   };
 
