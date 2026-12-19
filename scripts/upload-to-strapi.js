@@ -373,6 +373,14 @@ async function run() {
       author: 'Isuru',
       keywords: ['types of hammers','claw vs ball-peen hammer','dead blow hammer uses','how to identify a hammer','hammer head weight guide','sledgehammer vs club hammer','ToolScan app'],
       relatedPostIds: ['10', '11', '20', '22', '23', '27']
+    },
+    'clamp-types-c-clamp-bar-pipe-spring-identification-guide': {
+      slug: 'clamp-types-c-clamp-bar-pipe-spring-identification-guide',
+      excerpt: 'Identify any clamp by frame, jaw capacity, throat depth, and clamping force. Compare C-clamps, F-clamps, pipe, spring, parallel-jaw, and locking clamps with force ratings and materials.',
+      date: '2026-12-19',
+      author: 'Isuru',
+      keywords: ['types of clamps','C-clamp vs bar clamp','parallel jaw clamp vs pipe clamp','how to identify a clamp','clamping pressure for wood glue','best clamps for woodworking','ToolScan app'],
+      relatedPostIds: ['10', '14', '20', '23', '25', '29']
     }
   };
 
