@@ -374,6 +374,14 @@ async function run() {
       keywords: ['types of hammers','claw vs ball-peen hammer','dead blow hammer uses','how to identify a hammer','hammer head weight guide','sledgehammer vs club hammer','ToolScan app'],
       relatedPostIds: ['10', '11', '20', '22', '23', '27']
     },
+    'layout-squares-combination-speed-framing-try-square-guide': {
+      slug: 'layout-squares-combination-speed-framing-try-square-guide',
+      excerpt: 'Identify any layout square by shape, blade length, scales, and accuracy. Compare combination, speed, framing, try, and engineer\'s squares, with DIN 875 grades and a simple flip test.',
+      date: '2026-12-22',
+      author: 'Isuru',
+      keywords: ['types of squares', 'combination square vs speed square', 'framing square uses', 'try square vs engineer\'s square', 'how to check a square for accuracy', 'how to identify a square tool', 'ToolScan app'],
+      relatedPostIds: ['14', '20', '28', '30', '30']
+    },
     'clamp-types-c-clamp-bar-pipe-spring-identification-guide': {
       slug: 'clamp-types-c-clamp-bar-pipe-spring-identification-guide',
       excerpt: 'Identify any clamp by frame, jaw capacity, throat depth, and clamping force. Compare C-clamps, F-clamps, pipe, spring, parallel-jaw, and locking clamps with force ratings and materials.',
