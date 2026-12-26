@@ -374,6 +374,14 @@ async function run() {
       keywords: ['types of hammers','claw vs ball-peen hammer','dead blow hammer uses','how to identify a hammer','hammer head weight guide','sledgehammer vs club hammer','ToolScan app'],
       relatedPostIds: ['10', '11', '20', '22', '23', '27']
     },
+    'pry-bars-wrecking-bars-wonder-bar-cats-paw-identification-guide': {
+      slug: 'pry-bars-wrecking-bars-wonder-bar-cats-paw-identification-guide',
+      excerpt: 'Identify any pry bar by length, bend, tip thickness, and claw shape. Compare flat, wrecking, Wonder Bar, cat\'s paw, and aligning bars, with steel grades, HRC hardness, and safety tips.',
+      date: '2026-12-26',
+      author: 'Isuru',
+      keywords: ['types of pry bars', 'wrecking bar vs flat bar', 'what is a Wonder Bar', 'cat\'s paw nail puller', 'how to identify a pry bar', 'pry bar hardness HRC', 'ToolScan app'],
+      relatedPostIds: ['10', '20', '29', '30']
+    },
     'layout-squares-combination-speed-framing-try-square-guide': {
       slug: 'layout-squares-combination-speed-framing-try-square-guide',
       excerpt: 'Identify any layout square by shape, blade length, scales, and accuracy. Compare combination, speed, framing, try, and engineer\'s squares, with DIN 875 grades and a simple flip test.',
